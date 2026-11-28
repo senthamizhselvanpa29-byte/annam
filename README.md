@@ -28,9 +28,11 @@ A free calorie and nutrition tracker, in English, தமிழ் and हिं�
 - Type or speak several foods at once, in English, Tamil or Hindi ("2 idli and 1 bowl sambar", "இரண்டு இட்லி ஒரு கிண்ணம் சாம்பார்", "दो रोटी और एक कटोरी दाल")
 - Save a meal you eat often (My meals) and add it again with one tap
 - Healthy Indian recipes you can log with one tap (in Plans)
+- Free workout plans (in Plans): start walking, gentle chair moves, a home workout for starters, yoga for every day and a stronger home workout, 3 to 5 days a week for 4 weeks. A timer and a voice guide each move (only beeps if the phone has no Tamil or Hindi voice), the screen stays on, and each workout is saved to your exercise with the calories burned (MET values from the Compendium of Physical Activities)
+- Grocery list from your diet plan: the rice, dal, flour, vegetables, milk and other things to buy for the rest of this week or next week, for 1 to 6 people, with ticks, your own items, and share on WhatsApp
 - Install it on your phone from the browser ("Add to Home screen"); it works offline
 
-Your food log, sugar readings and settings stay on your own phone (browser storage). Only what you choose to send goes out: a meal photo or a question for the AI helper goes to the Annam AI server, a barcode goes to Open Food Facts, and the mic uses your phone browser's own speech service.
+Your food log, sugar readings and settings stay on your own phone (browser storage). Only what you choose to send goes out: a meal photo or a question for the AI helper goes to the Annam AI server, a barcode goes to Open Food Facts, and the mic uses your phone browser's own speech service. "See how it is done" in a workout opens a YouTube search.
 
 The website is published with GitHub Pages from the `main` branch.
 
@@ -46,6 +48,7 @@ All foods are stored in `foods.json` as values per 100 g (calories, protein, car
   59 dishes that failed sanity checks (energy density, macros not adding up) were left out.
 - **About 70 hand-checked foods** in `index.html`, with vitamins and minerals linked from a matching dish.
 - **Packaged foods:** looked up by barcode in Open Food Facts (open database, ODbL).
+- **Grocery list:** every dish the diet plan can pick has its raw ingredients per 100 g of cooked dish: Annam dishes use their own IFCT 2017 recipe and cooked yield; other dishes use a typical home recipe (or the INDB recipe), scaled so its calories match the dish; single foods (milk, fruit, eggs, nuts) are bought as they are. `tools/food-data/build_grocery.py` makes this data.
 
 Daily targets for vitamins and minerals follow the ICMR-NIN 2020 RDA for adults. Sodium is shown against a 2,000 mg limit, total sugars against 18% of daily calories (the 90 g a day reference intake) and saturated fat against 10%. Vitamin A is stored but not shown yet, because IFCT and INDB values are not all on the same basis.
 
