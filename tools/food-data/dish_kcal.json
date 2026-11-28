@@ -1,0 +1,440 @@
+{
+ "idli": {
+  "kcal": 145,
+  "en": "Idli",
+  "src": "annam",
+  "veg": true
+ },
+ "sambar": {
+  "kcal": 86.66666666666666,
+  "en": "Sambar",
+  "src": "annam",
+  "veg": true
+ },
+ "chutney": {
+  "kcal": 233.33333333333334,
+  "en": "Coconut chutney",
+  "src": "annam",
+  "veg": true
+ },
+ "dosa": {
+  "kcal": 166.25,
+  "en": "Plain dosa",
+  "src": "annam",
+  "veg": true
+ },
+ "pongal": {
+  "kcal": 140,
+  "en": "Ven pongal",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_pesarattu": {
+  "kcal": 194.7,
+  "en": "Pesarattu (green moong dosa)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_adai": {
+  "kcal": 243.3,
+  "en": "Adai (lentil dosa)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_avial": {
+  "kcal": 128.4,
+  "en": "Avial",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_ragi_dosa": {
+  "kcal": 162.5,
+  "en": "Ragi dosa",
+  "src": "annam",
+  "veg": true
+ },
+ "upma": {
+  "kcal": 125,
+  "en": "Upma",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_idiyappam": {
+  "kcal": 157.3,
+  "en": "Idiyappam",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_veg_kurma": {
+  "kcal": 116.3,
+  "en": "Vegetable kurma",
+  "src": "annam",
+  "veg": true
+ },
+ "appam": {
+  "kcal": 200,
+  "en": "Appam",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_egg_curry_home": {
+  "kcal": 139.4,
+  "en": "Egg curry (muttai kuzhambu)",
+  "src": "annam",
+  "veg": false
+ },
+ "BFP152": {
+  "kcal": 145.1,
+  "en": "Uttapam",
+  "src": "indb",
+  "veg": true
+ },
+ "oats": {
+  "kcal": 88,
+  "en": "Oats with milk",
+  "src": "annam",
+  "veg": true
+ },
+ "almonds": {
+  "kcal": 583.3333333333334,
+  "en": "Almonds",
+  "src": "annam",
+  "veg": true
+ },
+ "omelette": {
+  "kcal": 158.33333333333334,
+  "en": "Omelette",
+  "src": "annam",
+  "veg": false
+ },
+ "bread": {
+  "kcal": 266.6666666666667,
+  "en": "Whole wheat bread",
+  "src": "annam",
+  "veg": true
+ },
+ "tea": {
+  "kcal": 60,
+  "en": "Tea with sugar",
+  "src": "annam",
+  "veg": true
+ },
+ "egg": {
+  "kcal": 156,
+  "en": "Boiled egg",
+  "src": "annam",
+  "veg": false
+ },
+ "milk": {
+  "kcal": 60,
+  "en": "Milk",
+  "src": "annam",
+  "veg": true
+ },
+ "paratha": {
+  "kcal": 257.14285714285717,
+  "en": "Plain paratha",
+  "src": "annam",
+  "veg": true
+ },
+ "curd": {
+  "kcal": 50,
+  "en": "Curd",
+  "src": "annam",
+  "veg": true
+ },
+ "poha": {
+  "kcal": 138.88888888888889,
+  "en": "Poha",
+  "src": "annam",
+  "veg": true
+ },
+ "OSR100": {
+  "kcal": 159.9,
+  "en": "Gram flour chilla/cheela",
+  "src": "indb",
+  "veg": true
+ },
+ "BFP046": {
+  "kcal": 193.6,
+  "en": "Moong dal stuffed cheela/chilla",
+  "src": "indb",
+  "veg": true
+ },
+ "ASC474": {
+  "kcal": 216.5,
+  "en": "Dhokla",
+  "src": "indb",
+  "veg": true
+ },
+ "rice": {
+  "kcal": 128.125,
+  "en": "White rice",
+  "src": "annam",
+  "veg": true
+ },
+ "poriyal": {
+  "kcal": 90,
+  "en": "Vegetable poriyal",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_brown_rice": {
+  "kcal": 112.8,
+  "en": "Cooked brown rice",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_beans_poriyal": {
+  "kcal": 107.3,
+  "en": "Beans poriyal",
+  "src": "annam",
+  "veg": true
+ },
+ "rasam": {
+  "kcal": 40,
+  "en": "Rasam",
+  "src": "annam",
+  "veg": true
+ },
+ "kootu": {
+  "kcal": 106.66666666666666,
+  "en": "Kootu",
+  "src": "annam",
+  "veg": true
+ },
+ "buttermilk": {
+  "kcal": 20,
+  "en": "Buttermilk",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_samai_rice": {
+  "kcal": 104.2,
+  "en": "Cooked little millet (samai)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_keerai_masiyal": {
+  "kcal": 94.4,
+  "en": "Keerai masiyal (greens)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_varagu_rice": {
+  "kcal": 99.8,
+  "en": "Cooked kodo millet (varagu)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_mor_kuzhambu": {
+  "kcal": 88.5,
+  "en": "Mor kuzhambu",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_cabbage_poriyal": {
+  "kcal": 102.7,
+  "en": "Cabbage poriyal",
+  "src": "annam",
+  "veg": true
+ },
+ "ragi": {
+  "kcal": 133.33333333333331,
+  "en": "Ragi ball",
+  "src": "annam",
+  "veg": true
+ },
+ "curdrice": {
+  "kcal": 115,
+  "en": "Curd rice",
+  "src": "annam",
+  "veg": true
+ },
+ "fishcurry": {
+  "kcal": 115,
+  "en": "Fish curry",
+  "src": "annam",
+  "veg": false
+ },
+ "AN_meen_kuzhambu": {
+  "kcal": 104,
+  "en": "Fish curry (meen kuzhambu)",
+  "src": "annam",
+  "veg": false
+ },
+ "chickencurry": {
+  "kcal": 140,
+  "en": "Chicken curry",
+  "src": "annam",
+  "veg": false
+ },
+ "salad": {
+  "kcal": 30,
+  "en": "Cucumber carrot salad",
+  "src": "annam",
+  "veg": true
+ },
+ "chapati": {
+  "kcal": 262.5,
+  "en": "Chapati",
+  "src": "annam",
+  "veg": true
+ },
+ "dal": {
+  "kcal": 120,
+  "en": "Dal",
+  "src": "annam",
+  "veg": true
+ },
+ "sabzi": {
+  "kcal": 100,
+  "en": "Mixed veg curry",
+  "src": "annam",
+  "veg": true
+ },
+ "rajma": {
+  "kcal": 140,
+  "en": "Rajma",
+  "src": "annam",
+  "veg": true
+ },
+ "chana": {
+  "kcal": 160,
+  "en": "Chana masala",
+  "src": "annam",
+  "veg": true
+ },
+ "ASC273": {
+  "kcal": 59.1,
+  "en": "Cucumber raita",
+  "src": "indb",
+  "veg": true
+ },
+ "palak": {
+  "kcal": 173.33333333333331,
+  "en": "Palak paneer",
+  "src": "annam",
+  "veg": true
+ },
+ "khichdi": {
+  "kcal": 125,
+  "en": "Khichdi",
+  "src": "annam",
+  "veg": true
+ },
+ "vegbiryani": {
+  "kcal": 152,
+  "en": "Veg biryani",
+  "src": "annam",
+  "veg": true
+ },
+ "chickenbiryani": {
+  "kcal": 160,
+  "en": "Chicken biryani",
+  "src": "annam",
+  "veg": false
+ },
+ "sundal": {
+  "kcal": 120,
+  "en": "Chickpea sundal",
+  "src": "annam",
+  "veg": true
+ },
+ "peanuts": {
+  "kcal": 566.6666666666667,
+  "en": "Roasted peanuts",
+  "src": "annam",
+  "veg": true
+ },
+ "guava": {
+  "kcal": 37,
+  "en": "Guava",
+  "src": "annam",
+  "veg": true
+ },
+ "sprouts": {
+  "kcal": 100,
+  "en": "Sprouts salad",
+  "src": "annam",
+  "veg": true
+ },
+ "banana": {
+  "kcal": 88.98305084745762,
+  "en": "Banana",
+  "src": "annam",
+  "veg": true
+ },
+ "apple": {
+  "kcal": 52.197802197802204,
+  "en": "Apple",
+  "src": "annam",
+  "veg": true
+ },
+ "papaya": {
+  "kcal": 42.758620689655174,
+  "en": "Papaya",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_ragi_koozh": {
+  "kcal": 36.6,
+  "en": "Ragi koozh (with buttermilk)",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_wheat_dosa": {
+  "kcal": 177.6,
+  "en": "Wheat dosa",
+  "src": "annam",
+  "veg": true
+ },
+ "AN_tomato_chutney": {
+  "kcal": 122.8,
+  "en": "Tomato chutney (thakkali)",
+  "src": "annam",
+  "veg": true
+ },
+ "grilledchicken": {
+  "kcal": 165,
+  "en": "Grilled chicken",
+  "src": "annam",
+  "veg": false
+ },
+ "AN_chicken_curry_home": {
+  "kcal": 165.4,
+  "en": "Chicken curry (home style)",
+  "src": "annam",
+  "veg": false
+ },
+ "AN_egg_podimas": {
+  "kcal": 170.6,
+  "en": "Egg podimas (bhurji)",
+  "src": "annam",
+  "veg": false
+ },
+ "paneer": {
+  "kcal": 265,
+  "en": "Paneer",
+  "src": "annam",
+  "veg": true
+ },
+ "teanosugar": {
+  "kcal": 26.666666666666664,
+  "en": "Tea without sugar",
+  "src": "annam",
+  "veg": true
+ },
+ "coffeenosugar": {
+  "kcal": 36.666666666666664,
+  "en": "Coffee without sugar",
+  "src": "annam",
+  "veg": true
+ },
+ "coffee": {
+  "kcal": 73.33333333333333,
+  "en": "Filter coffee",
+  "src": "annam",
+  "veg": true
+ }
+}

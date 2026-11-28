@@ -246,6 +246,32 @@ main>*{min-width:0}
 .kpi small{font-size:12px}
 .pl-item>b{flex:none;min-width:40px;text-align:right}
 .print-only{display:none}
+.wk-intro{margin:0 2px}
+.wk-h{font-size:17px;margin:4px 2px 0}
+.wk-plan h3{font-size:17px}.wk-plan .nm{flex:1;min-width:0}
+.wk-pem{font-size:28px;line-height:1;width:46px;height:46px;display:grid;place-items:center;background:var(--surface2);border-radius:14px;flex:none}
+.wk-grid{display:grid;gap:6px;margin-top:12px}
+.wk-row{display:flex;align-items:center;gap:6px}.wk-row>span{flex:1 0 60px;min-width:0}
+.wk-dot{width:34px;height:34px;border-radius:50%;border:1px solid var(--line);background:transparent;font-size:13px;color:var(--muted);flex:none;padding:0}
+.wk-dot.on{background:var(--good);border-color:var(--good);color:#fff;font-weight:700}
+.wk-dot.nx{border:2px solid var(--brand);color:var(--ink);font-weight:700}
+.wk-today{margin-top:10px;width:100%;justify-content:center}
+.wk-stage{display:grid;gap:6px;justify-items:center;text-align:center;padding:4px 0}
+.wk-em{font-size:60px;line-height:1.15}
+.wk-stage h2{font-size:26px}
+.wk-big{font-family:var(--display);font-size:60px;font-weight:700;line-height:1}
+.wk-how{margin:0;font-size:14.5px;max-width:44ch}
+.wk-next{background:var(--surface2);border-radius:14px;padding:10px 12px;font-size:14px;max-width:44ch}
+.wk-ctl{display:grid;grid-template-columns:1fr 2fr 1fr;gap:8px}
+#wkp{display:grid;grid-template-rows:auto 1fr auto;gap:12px;min-height:min(560px,calc(100vh - 150px));min-height:min(560px,calc(100dvh - 150px))}
+.wk-top,.wk-bot{display:grid;gap:10px}.wk-stage{align-content:center}
+.wk-yt{color:var(--brand);font-weight:600;text-decoration:none}
+.gg h3{font-size:15px;margin:6px 0 2px;color:var(--muted)}
+.gi{display:flex;align-items:center;gap:10px;padding:9px 0;border-top:1px solid var(--line);font-size:14.5px;cursor:pointer}
+.gi input{width:20px;height:20px;flex:none;accent-color:var(--good);margin:0}
+.gi .nm{flex:1;min-width:0}
+.gi .amt{font-weight:600;white-space:nowrap}
+.gi.done .nm,.gi.done .amt{text-decoration:line-through;color:var(--muted)}
 @media print{
   :root:not([data-print]),:root[data-theme="dark"]{--bg:#fff;--surface:#fff;--surface2:#f2f1f6;--ink:#111;--muted:#555;--line:#ddd;--brand:#3B2F8F;color-scheme:light}
   body{background:#fff}
@@ -534,6 +560,208 @@ Object.assign(T.hi,{quickAdd:"सिर्फ़ कैलोरी जोड़
  b_sl5:"5 रातें 7 घंटे नींद",b_meas:"शरीर का पहला नाप",b_kg1:"1 किलो घटा",b_kg5:"5 किलो घटा",b_fast5:"5 उपवास पूरे",b_sc80:"दिन का स्कोर 80+",b_ph10:"खाने की 10 फ़ोटो",
  exportT:"डाउनलोड और प्रिंट",exportNote:"फ़ाइलें Excel या Google Sheets में खुलती हैं। रिपोर्ट प्रिंट करें या PDF में सेव करके डॉक्टर या डाइटीशियन को दिखाएँ।",dlDiary:"खाने की डायरी",dlDaily:"रोज़ का सारांश",printRep:"प्रिंट करें या PDF में सेव करें",
  repFor:"अन्नम भोजन रिपोर्ट",dateT:"तारीख",mealT:"भोजन",foodT:"खाना",amountT:"मात्रा",gramsT:"ग्राम"});
+// workout plans and the grocery list
+Object.assign(T.en,{workouts:"Workouts",close:"Close",minShort:"min",ex_home:"Home workout",ex_stretch:"Stretching / chair exercises",
+ b_wk1:"First guided workout",b_wk10:"10 guided workouts",b_wkplan:"Finished a workout plan",
+ wkIntro:"Free plans for home or outside. A timer and a voice guide each move, and every workout is saved to your exercise.",
+ wkMeta:"{w} weeks · {d} days a week · {m} min",wkLvl0:"Very easy",wkLvl1:"Easy",wkLvl2:"Medium",wkNeed:"You need: {x}",
+ wkStartPlan:"Start this plan",wkContinue:"Continue ({n} of {t} done)",wkWD:"Week {w} · Day {d}",wkWeek:"Week {w}",wkGo:"Start",wkMin:"about {m} min",wkMinN:"{n} min",
+ wkThisWeek:"This week: {n} of {d} workouts done",wkDoneToday:"Today's workout is done. Well done!",wkStop:"Stop this plan",wkOther:"Other plans",wkRestart:"Start the plan again",
+ wkFinished:"You finished this plan!",wkNextUp:"Next: {x}",wkWarm:"Warm-up",wkMain:"Workout",wkCool:"Cool-down",wkRounds:"{n} rounds",wkRound:"Round {r} of {n}",
+ wkTimes:"{n} times",wkRoundsN:"{n} rounds",wkEach:"each side",wkSec:"{n} sec",wkDone:"Done",wkPause:"Pause",wkResume:"Resume",wkPaused:"paused",wkSkip:"Skip",wkBack:"Back",wkEnd:"End",
+ wkSwitch:"Switch sides",wkHowYt:"See how it is done (YouTube)",wkVoice:"Voice",wkWell:"Well done!",wkSaved:"{m} min · {k} kcal, saved to today's exercise",
+ wkPartial:"You did part of the workout. It is saved, but this day is not ticked in the plan.",wkNoSave:"Too short to save.",
+ wkSafe:"Go at your own pace. Stop if you feel pain, dizziness, chest discomfort or very short of breath. If you have a heart, joint or other health problem, or you are pregnant, ask your doctor before you start.",
+ wkDm:"Diabetes: check your sugar before you start, and keep something sweet nearby in case it goes low.",
+ wkWalkTip:"Keep the app open while you walk. The voice tells you when to change speed.",wkHist:"Recent workouts",wkPart:"part done",
+ wkTodayBtn:"Today's workout: {x}",wkTry:"Try a free workout plan",wkEndQ:"End the workout?",wkSoFar:"So far: {m} min · {k} kcal",wkKeep:"Keep going",wkDiscard:"Don't save",wkGetReady:"Get ready",
+ wp_walk:"Start walking",wp_chair:"Gentle chair moves",wp_start:"Home workout: starter",wp_yoga:"Yoga for every day",wp_strong:"Home workout: stronger",
+ wd_walk:"Easy walks with brisk parts that get a little longer each week. Good for everyone.",
+ wd_chair:"Slow moves with a chair to hold. Good if you are new to exercise, older, or feel stiff.",
+ wd_start:"No jumping and nothing to buy. Builds strength in your legs, arms and tummy.",
+ wd_yoga:"Sun salutation, easy poses and calm breathing. Helps you feel less stiff and more relaxed.",
+ wd_strong:"Faster and harder, with jumping moves. Do the starter plan first if you are new.",
+ wn_walk:"comfortable shoes",wn_chair:"a strong chair without wheels, and a wall",wn_start:"a mat or towel, a wall and a chair",wn_yoga:"a mat or a folded bedsheet",wn_strong:"a mat or towel",
+ mv_march:"March on the spot",mh_march:"Lift your knees one at a time and swing your arms.",
+ mv_armc:"Arm circles",mh_armc:"Arms out to the sides. Make small circles, then bigger ones.",
+ mv_stepjack:"Step jacks",mh_stepjack:"Step one foot out to the side and raise both arms. Step in, then the other side.",
+ mv_jack:"Jumping jacks",mh_jack:"Jump your feet apart as your arms go up, then jump back.",
+ mv_squat:"Squats",mh_squat:"Feet apart. Sit back as if onto a chair, then stand up tall.",
+ mv_chairsq:"Sit to stand",mh_chairsq:"Sit on a chair. Stand up without using your hands, then sit down slowly.",
+ mv_wallpu:"Wall push-ups",mh_wallpu:"Hands on the wall at chest height. Bend your elbows, then push back.",
+ mv_kneepu:"Knee push-ups",mh_kneepu:"Hands under your shoulders, knees on the floor. Lower your chest, then push up.",
+ mv_pushup:"Push-ups",mh_pushup:"Body straight from head to heels. Lower your chest, then push up. Use your knees if you need to.",
+ mv_lunge:"Lunges",mh_lunge:"Step forward and bend both knees. Push back up. Hold a wall if you need to.",
+ mv_bridge:"Bridge (Setu bandhasana)",mh_bridge:"Lie on your back, knees bent. Lift your hips, hold, then lower slowly.",
+ mv_kplank:"Knee plank",mh_kplank:"On your elbows and knees, body straight. Hold and keep breathing.",
+ mv_plank:"Plank",mh_plank:"On your elbows and toes, body straight. Don't let your hips sag.",
+ mv_splank:"Side plank",mh_splank:"On one elbow and your knees or feet, lift your hips. Then the other side.",
+ mv_birddog:"Bird dog",mh_birddog:"On hands and knees, stretch out one arm and the opposite leg. Then switch.",
+ mv_superman:"Superman",mh_superman:"Lie face down. Lift your arms and legs a little, hold 2 seconds, then lower.",
+ mv_climber:"Mountain climbers",mh_climber:"In a push-up position, bring one knee in, then the other, quickly.",
+ mv_highknee:"High knees",mh_highknee:"Run on the spot and bring your knees up high.",
+ mv_kneelift:"Standing knee lifts",mh_kneelift:"Stand tall. Lift one knee to hip height, then the other.",
+ mv_calf:"Calf raises",mh_calf:"Hold a wall or chair. Rise onto your toes, then lower slowly.",
+ mv_crunch:"Crunches",mh_crunch:"Lie on your back, knees bent. Lift your shoulders a little, then lower.",
+ mv_deadbug:"Dead bug",mh_deadbug:"On your back, arms up, knees bent. Lower one arm and the opposite leg, then switch.",
+ mv_seatkl:"Seated knee lifts",mh_seatkl:"Sit tall on a chair. Lift one knee, then the other.",
+ mv_shroll:"Shoulder rolls",mh_shroll:"Roll your shoulders back in slow circles, then forward.",
+ mv_neck:"Neck stretch",mh_neck:"Slowly tilt your head to one side and hold, then the other side.",
+ mv_hamstr:"Hamstring stretch",mh_hamstr:"Keep one leg straight and gently reach towards your toes. Then the other leg.",
+ mv_quad:"Thigh stretch",mh_quad:"Hold a wall. Bend one knee and hold your foot behind you.",
+ mv_catcow:"Cat-cow (Marjariasana)",mh_catcow:"On hands and knees, round your back up, then gently let it dip.",
+ mv_child:"Child's pose (Balasana)",mh_child:"Kneel, sit back on your heels and stretch your arms forward.",
+ mv_cobra:"Cobra (Bhujangasana)",mh_cobra:"Lie face down, hands under your shoulders. Gently lift your chest.",
+ mv_tada:"Mountain pose (Tadasana)",mh_tada:"Stand tall with your arms up. Stretch from your toes to your fingers and breathe.",
+ mv_tree:"Tree pose (Vrikshasana)",mh_tree:"Stand on one leg with the other foot on your inner leg. Then switch.",
+ mv_triangle:"Triangle (Trikonasana)",mh_triangle:"Feet wide. Reach down to one leg with the other arm up. Then switch.",
+ mv_warrior:"Warrior (Virabhadrasana)",mh_warrior:"Feet wide, bend your front knee and stretch your arms out. Then switch.",
+ mv_surya:"Sun salutation (Surya namaskar)",mh_surya:"Do the 12 steps slowly with your breath. Tap Done when the rounds are over.",
+ mv_pawan:"Knee to chest (Pawanmuktasana)",mh_pawan:"On your back, hug both knees to your chest and breathe.",
+ mv_anulom:"Alternate nostril breathing (Anulom vilom)",mh_anulom:"Sit tall. Breathe in through one nostril and out through the other.",
+ mv_shava:"Rest (Shavasana)",mh_shava:"Lie on your back, arms at your sides, eyes closed. Relax.",
+ mv_walkE:"Easy walk",mh_walkE:"Walk at a comfortable pace.",mv_walkB:"Brisk walk",mh_walkB:"Walk fast enough that talking is a little hard.",
+ mv_walkF:"Fast walk",mh_walkF:"Walk as fast as you can without running.",mv_rest:"Rest",mh_rest:"Breathe and get ready for the next move.",
+ grocT:"Grocery list",grFrom:"From today",grNext:"Next week",grPeople:"How many people",grFor:"For the meals in your diet plan, {a} to {b} ({n} days).",grFor1:"For the meals in your diet plan on {a}.",
+ grShare:"Share list",grClear:"Clear ticks",grAdd:"Add your own item",grAddPh:"Add your own: soap, curry leaves…",
+ grNote:"Amounts are for the food you eat. Buy a little extra for peels, bones and cleaning. If you swap meals or make a new plan, the list changes too.",
+ grLeft:"{n} left to buy",grAllDone:"All bought!",grPpl:"{n} people",grSlices:"{n} slices",
+ gg_veg:"Vegetables",gg_fruit:"Fruits",gg_grain:"Rice, flour and grains",gg_dal:"Dals and pulses",gg_dairy:"Milk, curd and paneer",gg_meat:"Eggs, chicken and fish",
+ gg_oil:"Oil, coconut and nuts",gg_pantry:"Tea, coffee, sugar and tamarind",gg_spice:"Spices and salt (check you have them)",gg_other:"Other dishes",gg_mine:"My items"});
+Object.assign(T.ta,{workouts:"உடற்பயிற்சி",close:"மூடு",minShort:"நிமி",ex_home:"வீட்டு உடற்பயிற்சி",ex_stretch:"நீட்சி / நாற்காலி பயிற்சி",
+ b_wk1:"முதல் வழிகாட்டிய பயிற்சி",b_wk10:"10 வழிகாட்டிய பயிற்சிகள்",b_wkplan:"பயிற்சித் திட்டம் முடிந்தது",
+ wkIntro:"வீட்டிலோ வெளியிலோ செய்யக்கூடிய இலவசத் திட்டங்கள். ஒவ்வொரு பயிற்சிக்கும் டைமரும் குரலும் வழிகாட்டும்; ஒவ்வொரு முறையும் உங்கள் உடற்பயிற்சியில் சேமிக்கப்படும்.",
+ wkMeta:"{w} வாரம் · வாரத்துக்கு {d} நாள் · {m} நிமி",wkLvl0:"மிக எளிது",wkLvl1:"எளிது",wkLvl2:"நடுத்தரம்",wkNeed:"தேவை: {x}",
+ wkStartPlan:"இந்தத் திட்டத்தைத் தொடங்கு",wkContinue:"தொடருங்கள் ({t} இல் {n} முடிந்தது)",wkWD:"வாரம் {w} · நாள் {d}",wkWeek:"வாரம் {w}",wkGo:"தொடங்கு",wkMin:"சுமார் {m} நிமி",wkMinN:"{n} நிமி",
+ wkThisWeek:"இந்த வாரம்: {d} இல் {n} பயிற்சிகள் முடிந்தன",wkDoneToday:"இன்றைய பயிற்சி முடிந்தது. அருமை!",wkStop:"இந்தத் திட்டத்தை நிறுத்து",wkOther:"பிற திட்டங்கள்",wkRestart:"திட்டத்தை மீண்டும் தொடங்கு",
+ wkFinished:"இந்தத் திட்டத்தை முடித்துவிட்டீர்கள்!",wkNextUp:"அடுத்து: {x}",wkWarm:"தயார்ப் பயிற்சி",wkMain:"பயிற்சி",wkCool:"தளர்வுப் பயிற்சி",wkRounds:"{n} சுற்றுகள்",wkRound:"சுற்று {r} / {n}",
+ wkTimes:"{n} முறை",wkRoundsN:"{n} சுற்றுகள்",wkEach:"ஒவ்வொரு பக்கமும்",wkSec:"{n} வினாடி",wkDone:"முடிந்தது",wkPause:"இடைநிறுத்து",wkResume:"தொடர்",wkPaused:"இடைநிறுத்தப்பட்டது",wkSkip:"தவிர்",wkBack:"பின்",wkEnd:"முடிக்க",
+ wkSwitch:"பக்கம் மாற்றுங்கள்",wkHowYt:"எப்படிச் செய்வது என்று பாருங்கள் (YouTube)",wkVoice:"குரல்",wkWell:"அருமை!",wkSaved:"{m} நிமி · {k} கலோரி, இன்றைய உடற்பயிற்சியில் சேமிக்கப்பட்டது",
+ wkPartial:"பயிற்சியின் ஒரு பகுதியைச் செய்தீர்கள். சேமிக்கப்பட்டது, ஆனால் திட்டத்தில் இந்த நாள் குறிக்கப்படவில்லை.",wkNoSave:"சேமிக்க மிகக் குறைவு.",
+ wkSafe:"உங்கள் வேகத்தில் செய்யுங்கள். வலி, தலைசுற்றல், மார்பு அசௌகரியம் அல்லது கடும் மூச்சுத்திணறல் இருந்தால் நிறுத்துங்கள். இதயம், மூட்டு அல்லது வேறு உடல்நலப் பிரச்சனை இருந்தால், அல்லது கர்ப்பமாக இருந்தால், தொடங்கும் முன் மருத்துவரிடம் கேளுங்கள்.",
+ wkDm:"நீரிழிவு: தொடங்கும் முன் சர்க்கரையைச் சோதியுங்கள்; சர்க்கரை குறைந்தால் சாப்பிட ஏதாவது இனிப்பை அருகில் வைத்திருங்கள்.",
+ wkWalkTip:"நடக்கும்போது செயலியைத் திறந்தே வையுங்கள். வேகத்தை எப்போது மாற்றுவது என்று குரல் சொல்லும்.",wkHist:"சமீபத்திய பயிற்சிகள்",wkPart:"பகுதி மட்டும்",
+ wkTodayBtn:"இன்றைய பயிற்சி: {x}",wkTry:"இலவசப் பயிற்சித் திட்டத்தை முயலுங்கள்",wkEndQ:"பயிற்சியை முடிக்கவா?",wkSoFar:"இதுவரை: {m} நிமி · {k} கலோரி",wkKeep:"தொடர்ந்து செய்",wkDiscard:"சேமிக்க வேண்டாம்",wkGetReady:"தயாராகுங்கள்",
+ wp_walk:"நடக்கத் தொடங்குங்கள்",wp_chair:"நாற்காலியுடன் எளிய பயிற்சி",wp_start:"வீட்டுப் பயிற்சி: தொடக்கம்",wp_yoga:"தினமும் யோகா",wp_strong:"வீட்டுப் பயிற்சி: அடுத்த நிலை",
+ wd_walk:"ஒவ்வொரு வாரமும் சிறிது நீளும் எளிய நடை, இடையில் வேக நடையுடன். எல்லோருக்கும் ஏற்றது.",
+ wd_chair:"பிடித்துக்கொள்ள நாற்காலியுடன் மெதுவான பயிற்சிகள். உடற்பயிற்சிக்குப் புதியவர்கள், வயதானவர்கள், உடல் இறுக்கம் உள்ளவர்களுக்கு ஏற்றது.",
+ wd_start:"குதிக்க வேண்டாம், எதுவும் வாங்க வேண்டாம். கால், கை, வயிற்றுக்கு வலிமை தரும்.",
+ wd_yoga:"சூரிய நமஸ்காரம், எளிய ஆசனங்கள், அமைதியான மூச்சுப் பயிற்சி. உடல் இறுக்கம் குறையவும் மனம் அமைதியாகவும் உதவும்.",
+ wd_strong:"வேகமானது, கடினமானது, குதிக்கும் பயிற்சிகளுடன். புதியவர் என்றால் முதலில் தொடக்கத் திட்டத்தைச் செய்யுங்கள்.",
+ wn_walk:"வசதியான காலணி",wn_chair:"சக்கரம் இல்லாத உறுதியான நாற்காலி, ஒரு சுவர்",wn_start:"ஒரு பாய் அல்லது துண்டு, சுவர், நாற்காலி",wn_yoga:"ஒரு பாய் அல்லது மடித்த போர்வை",wn_strong:"ஒரு பாய் அல்லது துண்டு",
+ mv_march:"இருந்த இடத்தில் நடை",mh_march:"முழங்கால்களை ஒவ்வொன்றாக உயர்த்தி, கைகளை வீசுங்கள்.",
+ mv_armc:"கை சுழற்சி",mh_armc:"கைகளைப் பக்கவாட்டில் நீட்டி, சிறிய வட்டங்கள், பிறகு பெரிய வட்டங்கள் போடுங்கள்.",
+ mv_stepjack:"பக்கவாட்டு அடி",mh_stepjack:"ஒரு காலைப் பக்கவாட்டில் வைத்து இரு கைகளையும் உயர்த்துங்கள். திரும்பி வந்து, மறுபக்கம்.",
+ mv_jack:"ஜம்பிங் ஜாக்ஸ்",mh_jack:"கைகளை உயர்த்தியபடி கால்களை விரித்துக் குதியுங்கள், பிறகு திரும்பக் குதியுங்கள்.",
+ mv_squat:"ஸ்குவாட்",mh_squat:"கால்களை விரித்து, நாற்காலியில் அமர்வது போல் கீழே இறங்கி, நேராக எழுங்கள்.",
+ mv_chairsq:"அமர்ந்து எழுதல்",mh_chairsq:"நாற்காலியில் அமருங்கள். கைகளை ஊன்றாமல் எழுந்து, மெதுவாக அமருங்கள்.",
+ mv_wallpu:"சுவர் புஷ்-அப்",mh_wallpu:"மார்பு உயரத்தில் சுவரில் கைகளை வைத்து, முழங்கைகளை மடக்கி, மீண்டும் தள்ளுங்கள்.",
+ mv_kneepu:"முழங்கால் புஷ்-அப்",mh_kneepu:"கைகள் தோள்களுக்குக் கீழே, முழங்கால்கள் தரையில். மார்பைத் தாழ்த்தி, மேலே தள்ளுங்கள்.",
+ mv_pushup:"புஷ்-அப்",mh_pushup:"தலை முதல் குதிகால் வரை உடல் நேராக. மார்பைத் தாழ்த்தி மேலே தள்ளுங்கள். முடியாவிட்டால் முழங்கால்களை ஊன்றுங்கள்.",
+ mv_lunge:"லஞ்ச்",mh_lunge:"ஒரு அடி முன்னே வைத்து இரு முழங்கால்களையும் மடக்குங்கள். மீண்டும் எழுங்கள். தேவைப்பட்டால் சுவரைப் பிடியுங்கள்.",
+ mv_bridge:"பாலம் (சேது பந்தாசனம்)",mh_bridge:"மல்லாந்து படுத்து முழங்கால்களை மடக்குங்கள். இடுப்பை உயர்த்தி, நிறுத்தி, மெதுவாக இறக்குங்கள்.",
+ mv_kplank:"முழங்கால் பிளாங்க்",mh_kplank:"முழங்கைகள், முழங்கால்கள் மீது உடலை நேராக வையுங்கள். மூச்சு விட்டபடி நிறுத்துங்கள்.",
+ mv_plank:"பிளாங்க்",mh_plank:"முழங்கைகள், கால் விரல்கள் மீது உடலை நேராக வையுங்கள். இடுப்பு கீழே இறங்க வேண்டாம்.",
+ mv_splank:"பக்க பிளாங்க்",mh_splank:"ஒரு முழங்கை, முழங்கால்கள் அல்லது பாதங்கள் மீது இடுப்பை உயர்த்துங்கள். பிறகு மறுபக்கம்.",
+ mv_birddog:"பறவை-நாய் பயிற்சி",mh_birddog:"கைகள், முழங்கால்கள் மீது இருந்து ஒரு கையையும் எதிர்க் காலையும் நீட்டுங்கள். பிறகு மாற்றுங்கள்.",
+ mv_superman:"சூப்பர்மேன்",mh_superman:"குப்புறப் படுத்து, கைகளையும் கால்களையும் சிறிது உயர்த்தி, 2 வினாடி நிறுத்தி, இறக்குங்கள்.",
+ mv_climber:"மலை ஏறுதல்",mh_climber:"புஷ்-அப் நிலையில் ஒரு முழங்காலை முன்னே கொண்டு வந்து, பிறகு மற்றொன்றை, வேகமாக.",
+ mv_highknee:"உயர் முழங்கால் ஓட்டம்",mh_highknee:"இருந்த இடத்தில் ஓடி, முழங்கால்களை உயரமாகத் தூக்குங்கள்.",
+ mv_kneelift:"நின்று முழங்கால் தூக்குதல்",mh_kneelift:"நேராக நின்று ஒரு முழங்காலை இடுப்பு உயரத்துக்குத் தூக்குங்கள், பிறகு மற்றொன்று.",
+ mv_calf:"குதிகால் உயர்த்துதல்",mh_calf:"சுவர் அல்லது நாற்காலியைப் பிடித்து, கால் விரல்களில் எழுந்து, மெதுவாக இறங்குங்கள்.",
+ mv_crunch:"கிரஞ்ச்",mh_crunch:"மல்லாந்து படுத்து முழங்கால்களை மடக்கி, தோள்களைச் சிறிது உயர்த்தி, இறக்குங்கள்.",
+ mv_deadbug:"டெட் பக்",mh_deadbug:"மல்லாந்து படுத்து, கைகள் மேலே, முழங்கால்கள் மடக்கி. ஒரு கையையும் எதிர்க் காலையும் தாழ்த்தி, பிறகு மாற்றுங்கள்.",
+ mv_seatkl:"அமர்ந்து முழங்கால் தூக்குதல்",mh_seatkl:"நாற்காலியில் நேராக அமர்ந்து ஒரு முழங்காலைத் தூக்குங்கள், பிறகு மற்றொன்று.",
+ mv_shroll:"தோள் சுழற்சி",mh_shroll:"தோள்களை மெதுவாகப் பின்னோக்கி வட்டமாகச் சுழற்றுங்கள், பிறகு முன்னோக்கி.",
+ mv_neck:"கழுத்து நீட்சி",mh_neck:"தலையை மெதுவாக ஒரு பக்கம் சாய்த்து நிறுத்துங்கள், பிறகு மறுபக்கம்.",
+ mv_hamstr:"தொடை பின்புற நீட்சி",mh_hamstr:"ஒரு காலை நேராக வைத்து, கால் விரல்களை நோக்கி மெதுவாக நீட்டுங்கள். பிறகு மற்ற கால்.",
+ mv_quad:"தொடை முன்புற நீட்சி",mh_quad:"சுவரைப் பிடித்து, ஒரு முழங்காலை மடக்கி, பாதத்தைப் பின்னால் பிடியுங்கள்.",
+ mv_catcow:"பூனை-பசு (மார்ஜரியாசனம்)",mh_catcow:"கைகள், முழங்கால்கள் மீது இருந்து முதுகை மேலே வளைத்து, பிறகு மெதுவாகக் கீழே தாழ்த்துங்கள்.",
+ mv_child:"குழந்தை நிலை (பாலாசனம்)",mh_child:"மண்டியிட்டு குதிகால்கள் மீது அமர்ந்து, கைகளை முன்னே நீட்டுங்கள்.",
+ mv_cobra:"புஜங்காசனம்",mh_cobra:"குப்புறப் படுத்து, கைகளைத் தோள்களுக்குக் கீழே வைத்து, மார்பை மெதுவாக உயர்த்துங்கள்.",
+ mv_tada:"தாடாசனம்",mh_tada:"நேராக நின்று கைகளை உயர்த்துங்கள். கால் விரல் முதல் கை விரல் வரை நீட்டி, மூச்சு விடுங்கள்.",
+ mv_tree:"விருட்சாசனம்",mh_tree:"ஒரு காலில் நின்று, மற்ற பாதத்தை உள் தொடையில் வையுங்கள். பிறகு மாற்றுங்கள்.",
+ mv_triangle:"திரிகோணாசனம்",mh_triangle:"கால்களை அகலமாக விரித்து, ஒரு காலை நோக்கிக் குனிந்து, மற்ற கையை மேலே உயர்த்துங்கள். பிறகு மாற்றுங்கள்.",
+ mv_warrior:"வீரபத்ராசனம்",mh_warrior:"கால்களை அகலமாக வைத்து, முன் முழங்காலை மடக்கி, கைகளை நீட்டுங்கள். பிறகு மாற்றுங்கள்.",
+ mv_surya:"சூரிய நமஸ்காரம்",mh_surya:"12 நிலைகளையும் மூச்சுடன் மெதுவாகச் செய்யுங்கள். சுற்றுகள் முடிந்ததும் முடிந்தது என்பதைத் தொடுங்கள்.",
+ mv_pawan:"பவனமுக்தாசனம்",mh_pawan:"மல்லாந்து படுத்து இரு முழங்கால்களையும் மார்போடு அணைத்து மூச்சு விடுங்கள்.",
+ mv_anulom:"அனுலோம் விலோம் (மாற்று நாசி மூச்சு)",mh_anulom:"நேராக அமர்ந்து, ஒரு நாசியால் மூச்சை இழுத்து, மற்ற நாசியால் விடுங்கள்.",
+ mv_shava:"சவாசனம் (ஓய்வு)",mh_shava:"மல்லாந்து படுத்து, கைகளைப் பக்கவாட்டில் வைத்து, கண்களை மூடி, தளர்வாக இருங்கள்.",
+ mv_walkE:"மெதுவான நடை",mh_walkE:"வசதியான வேகத்தில் நடங்கள்.",mv_walkB:"வேக நடை",mh_walkB:"பேசுவது சிறிது கடினமாகும் அளவு வேகமாக நடங்கள்.",
+ mv_walkF:"மிக வேக நடை",mh_walkF:"ஓடாமல், முடிந்த அளவு வேகமாக நடங்கள்.",mv_rest:"ஓய்வு",mh_rest:"மூச்சு விட்டு, அடுத்த பயிற்சிக்குத் தயாராகுங்கள்.",
+ grocT:"மளிகைப் பட்டியல்",grFrom:"இன்று முதல்",grNext:"அடுத்த வாரம்",grPeople:"எத்தனை பேர்",grFor:"உங்கள் உணவுத் திட்டத்தின் உணவுகளுக்கு, {a} முதல் {b} வரை ({n} நாள்).",grFor1:"{a} அன்று உங்கள் உணவுத் திட்டத்தின் உணவுகளுக்கு.",
+ grShare:"பட்டியலைப் பகிர்",grClear:"குறிகளை அழி",grAdd:"உங்கள் பொருளைச் சேர்க்கவும்",grAddPh:"நீங்களே சேர்க்கவும்: சோப்பு, கறிவேப்பிலை…",
+ grNote:"அளவுகள் சாப்பிடும் பகுதிக்கானவை. தோல், எலும்பு, சுத்தம் செய்வதற்காகச் சிறிது கூடுதலாக வாங்குங்கள். உணவை மாற்றினாலோ புதிய திட்டம் செய்தாலோ இந்தப் பட்டியலும் மாறும்.",
+ grLeft:"இன்னும் {n} வாங்க வேண்டும்",grAllDone:"எல்லாம் வாங்கியாச்சு!",grPpl:"{n} பேர்",grSlices:"{n} துண்டுகள்",
+ gg_veg:"காய்கறிகள்",gg_fruit:"பழங்கள்",gg_grain:"அரிசி, மாவு, தானியங்கள்",gg_dal:"பருப்பு, பயறு வகைகள்",gg_dairy:"பால், தயிர், பனீர்",gg_meat:"முட்டை, கோழி, மீன்",
+ gg_oil:"எண்ணெய், தேங்காய், கொட்டைகள்",gg_pantry:"டீ, காபி, சர்க்கரை, புளி",gg_spice:"மசாலா, உப்பு (வீட்டில் உள்ளதா பாருங்கள்)",gg_other:"பிற உணவுகள்",gg_mine:"என் பொருட்கள்"});
+Object.assign(T.hi,{workouts:"वर्कआउट",close:"बंद करें",minShort:"मिनट",ex_home:"घर पर वर्कआउट",ex_stretch:"स्ट्रेचिंग / कुर्सी व्यायाम",
+ b_wk1:"पहला गाइडेड वर्कआउट",b_wk10:"10 गाइडेड वर्कआउट",b_wkplan:"वर्कआउट प्लान पूरा",
+ wkIntro:"घर या बाहर के लिए मुफ़्त प्लान। हर व्यायाम में टाइमर और आवाज़ साथ देते हैं, और हर वर्कआउट आपकी एक्सरसाइज़ में सेव होता है।",
+ wkMeta:"{w} हफ़्ते · हफ़्ते में {d} दिन · {m} मिनट",wkLvl0:"बहुत आसान",wkLvl1:"आसान",wkLvl2:"मध्यम",wkNeed:"ज़रूरत: {x}",
+ wkStartPlan:"यह प्लान शुरू करें",wkContinue:"जारी रखें ({t} में से {n} हुए)",wkWD:"हफ़्ता {w} · दिन {d}",wkWeek:"हफ़्ता {w}",wkGo:"शुरू करें",wkMin:"लगभग {m} मिनट",wkMinN:"{n} मिनट",
+ wkThisWeek:"इस हफ़्ते: {d} में से {n} वर्कआउट हुए",wkDoneToday:"आज का वर्कआउट हो गया। शाबाश!",wkStop:"यह प्लान रोकें",wkOther:"दूसरे प्लान",wkRestart:"प्लान फिर से शुरू करें",
+ wkFinished:"आपने यह प्लान पूरा कर लिया!",wkNextUp:"अगला: {x}",wkWarm:"वार्म-अप",wkMain:"वर्कआउट",wkCool:"कूल-डाउन",wkRounds:"{n} राउंड",wkRound:"राउंड {r} / {n}",
+ wkTimes:"{n} बार",wkRoundsN:"{n} चक्र",wkEach:"हर तरफ़",wkSec:"{n} सेकंड",wkDone:"हो गया",wkPause:"रोकें",wkResume:"जारी रखें",wkPaused:"रुका हुआ",wkSkip:"छोड़ें",wkBack:"पीछे",wkEnd:"ख़त्म करें",
+ wkSwitch:"तरफ़ बदलें",wkHowYt:"कैसे करें, देखें (YouTube)",wkVoice:"आवाज़",wkWell:"शाबाश!",wkSaved:"{m} मिनट · {k} कैलोरी, आज की एक्सरसाइज़ में सेव हुआ",
+ wkPartial:"आपने वर्कआउट का कुछ हिस्सा किया। यह सेव हुआ, पर प्लान में यह दिन टिक नहीं हुआ।",wkNoSave:"सेव करने के लिए बहुत छोटा।",
+ wkSafe:"अपनी रफ़्तार से करें। दर्द, चक्कर, सीने में तकलीफ़ या बहुत साँस फूलने पर रुक जाएँ। दिल, जोड़ों या कोई और स्वास्थ्य समस्या हो, या आप गर्भवती हों, तो शुरू करने से पहले डॉक्टर से पूछें।",
+ wkDm:"डायबिटीज़: शुरू करने से पहले शुगर जाँचें, और शुगर कम होने पर लेने के लिए कुछ मीठा पास रखें।",
+ wkWalkTip:"चलते समय ऐप खुला रखें। रफ़्तार कब बदलनी है, आवाज़ बताएगी।",wkHist:"हाल के वर्कआउट",wkPart:"कुछ हिस्सा",
+ wkTodayBtn:"आज का वर्कआउट: {x}",wkTry:"मुफ़्त वर्कआउट प्लान आज़माएँ",wkEndQ:"वर्कआउट ख़त्म करें?",wkSoFar:"अब तक: {m} मिनट · {k} कैलोरी",wkKeep:"जारी रखें",wkDiscard:"सेव न करें",wkGetReady:"तैयार हो जाइए",
+ wp_walk:"चलना शुरू करें",wp_chair:"कुर्सी के साथ हल्के व्यायाम",wp_start:"घर पर वर्कआउट: शुरुआत",wp_yoga:"रोज़ का योग",wp_strong:"घर पर वर्कआउट: अगला स्तर",
+ wd_walk:"आसान सैर, बीच में तेज़ चाल के साथ, जो हर हफ़्ते थोड़ी लंबी होती है। सबके लिए अच्छी।",
+ wd_chair:"सहारे के लिए कुर्सी के साथ धीमे व्यायाम। व्यायाम में नए लोगों, बुज़ुर्गों या जकड़न वालों के लिए अच्छे।",
+ wd_start:"न कूदना, न कुछ ख़रीदना। पैरों, बाँहों और पेट की ताक़त बढ़ाता है।",
+ wd_yoga:"सूर्य नमस्कार, आसान आसन और शांत साँस। जकड़न कम करने और मन शांत करने में मदद करता है।",
+ wd_strong:"तेज़ और कठिन, कूदने वाले व्यायाम के साथ। नए हैं तो पहले शुरुआत वाला प्लान करें।",
+ wn_walk:"आरामदायक जूते",wn_chair:"बिना पहियों की मज़बूत कुर्सी और एक दीवार",wn_start:"चटाई या तौलिया, एक दीवार और एक कुर्सी",wn_yoga:"चटाई या मोड़ी हुई चादर",wn_strong:"चटाई या तौलिया",
+ mv_march:"एक जगह मार्च",mh_march:"घुटने एक-एक करके उठाएँ और हाथ हिलाएँ।",
+ mv_armc:"बाँहों के गोले",mh_armc:"बाँहें बगल में फैलाएँ। छोटे गोले, फिर बड़े गोले बनाएँ।",
+ mv_stepjack:"स्टेप जैक",mh_stepjack:"एक पैर बगल में रखें और दोनों हाथ ऊपर उठाएँ। वापस आएँ, फिर दूसरी तरफ़।",
+ mv_jack:"जंपिंग जैक",mh_jack:"हाथ ऊपर उठाते हुए पैर फैलाकर कूदें, फिर वापस कूदें।",
+ mv_squat:"स्क्वाट",mh_squat:"पैर फैलाएँ। जैसे कुर्सी पर बैठ रहे हों वैसे नीचे जाएँ, फिर सीधे खड़े हों।",
+ mv_chairsq:"बैठना-उठना",mh_chairsq:"कुर्सी पर बैठें। बिना हाथों के सहारे खड़े हों, फिर धीरे से बैठें।",
+ mv_wallpu:"दीवार पुश-अप",mh_wallpu:"छाती की ऊँचाई पर दीवार पर हाथ रखें। कोहनी मोड़ें, फिर वापस धकेलें।",
+ mv_kneepu:"घुटनों वाला पुश-अप",mh_kneepu:"हाथ कंधों के नीचे, घुटने ज़मीन पर। छाती नीचे करें, फिर ऊपर धकेलें।",
+ mv_pushup:"पुश-अप",mh_pushup:"सिर से एड़ी तक शरीर सीधा। छाती नीचे करें, फिर ऊपर धकेलें। ज़रूरत हो तो घुटने टिकाएँ।",
+ mv_lunge:"लंज",mh_lunge:"एक कदम आगे रखें और दोनों घुटने मोड़ें। वापस ऊपर आएँ। ज़रूरत हो तो दीवार पकड़ें।",
+ mv_bridge:"ब्रिज (सेतु बंधासन)",mh_bridge:"पीठ के बल लेटें, घुटने मोड़ें। कूल्हे ऊपर उठाएँ, रुकें, फिर धीरे से नीचे लाएँ।",
+ mv_kplank:"घुटनों वाला प्लैंक",mh_kplank:"कोहनियों और घुटनों पर शरीर सीधा रखें। साँस लेते हुए रुकें।",
+ mv_plank:"प्लैंक",mh_plank:"कोहनियों और पंजों पर शरीर सीधा रखें। कूल्हे नीचे न गिरने दें।",
+ mv_splank:"साइड प्लैंक",mh_splank:"एक कोहनी और घुटनों या पैरों पर कूल्हे उठाएँ। फिर दूसरी तरफ़।",
+ mv_birddog:"बर्ड डॉग",mh_birddog:"हाथों और घुटनों पर रहकर एक हाथ और उल्टा पैर सीधा फैलाएँ। फिर बदलें।",
+ mv_superman:"सुपरमैन",mh_superman:"पेट के बल लेटें। हाथ और पैर थोड़ा उठाएँ, 2 सेकंड रुकें, फिर नीचे लाएँ।",
+ mv_climber:"माउंटेन क्लाइंबर",mh_climber:"पुश-अप की स्थिति में एक घुटना आगे लाएँ, फिर दूसरा, तेज़ी से।",
+ mv_highknee:"हाई नीज़",mh_highknee:"एक जगह दौड़ें और घुटने ऊँचे उठाएँ।",
+ mv_kneelift:"खड़े होकर घुटना उठाना",mh_kneelift:"सीधे खड़े हों। एक घुटना कूल्हे की ऊँचाई तक उठाएँ, फिर दूसरा।",
+ mv_calf:"एड़ी उठाना",mh_calf:"दीवार या कुर्सी पकड़ें। पंजों पर ऊपर उठें, फिर धीरे से नीचे आएँ।",
+ mv_crunch:"क्रंच",mh_crunch:"पीठ के बल लेटें, घुटने मोड़ें। कंधे थोड़ा उठाएँ, फिर नीचे लाएँ।",
+ mv_deadbug:"डेड बग",mh_deadbug:"पीठ के बल, हाथ ऊपर, घुटने मुड़े। एक हाथ और उल्टा पैर नीचे लाएँ, फिर बदलें।",
+ mv_seatkl:"बैठकर घुटना उठाना",mh_seatkl:"कुर्सी पर सीधे बैठें। एक घुटना उठाएँ, फिर दूसरा।",
+ mv_shroll:"कंधे घुमाना",mh_shroll:"कंधों को धीरे-धीरे पीछे की ओर गोल घुमाएँ, फिर आगे की ओर।",
+ mv_neck:"गर्दन का खिंचाव",mh_neck:"सिर को धीरे से एक तरफ़ झुकाकर रुकें, फिर दूसरी तरफ़।",
+ mv_hamstr:"जाँघ के पीछे का खिंचाव",mh_hamstr:"एक पैर सीधा रखकर धीरे से पंजों की ओर झुकें। फिर दूसरा पैर।",
+ mv_quad:"जाँघ के आगे का खिंचाव",mh_quad:"दीवार पकड़ें। एक घुटना मोड़कर पैर को पीछे से पकड़ें।",
+ mv_catcow:"मार्जरी आसन (कैट-काउ)",mh_catcow:"हाथों और घुटनों पर रहकर पीठ ऊपर गोल करें, फिर धीरे से नीचे झुकाएँ।",
+ mv_child:"बालासन",mh_child:"घुटनों के बल बैठकर एड़ियों पर बैठें और हाथ आगे फैलाएँ।",
+ mv_cobra:"भुजंगासन",mh_cobra:"पेट के बल लेटें, हाथ कंधों के नीचे। धीरे से छाती उठाएँ।",
+ mv_tada:"ताड़ासन",mh_tada:"सीधे खड़े होकर हाथ ऊपर उठाएँ। पंजों से उंगलियों तक खिंचाव दें और साँस लें।",
+ mv_tree:"वृक्षासन",mh_tree:"एक पैर पर खड़े हों, दूसरा पैर भीतरी जाँघ पर रखें। फिर बदलें।",
+ mv_triangle:"त्रिकोणासन",mh_triangle:"पैर चौड़े करें। एक पैर की ओर झुकें, दूसरा हाथ ऊपर। फिर बदलें।",
+ mv_warrior:"वीरभद्रासन",mh_warrior:"पैर चौड़े रखें, आगे वाला घुटना मोड़ें और बाँहें फैलाएँ। फिर बदलें।",
+ mv_surya:"सूर्य नमस्कार",mh_surya:"12 स्थितियाँ साँस के साथ धीरे-धीरे करें। चक्र पूरे होने पर हो गया दबाएँ।",
+ mv_pawan:"पवनमुक्तासन",mh_pawan:"पीठ के बल लेटकर दोनों घुटने छाती से लगाएँ और साँस लें।",
+ mv_anulom:"अनुलोम-विलोम",mh_anulom:"सीधे बैठें। एक नथुने से साँस लें और दूसरे से छोड़ें।",
+ mv_shava:"शवासन (आराम)",mh_shava:"पीठ के बल लेटें, हाथ बगल में, आँखें बंद। शरीर ढीला छोड़ें।",
+ mv_walkE:"आराम से चलना",mh_walkE:"आरामदायक रफ़्तार से चलें।",mv_walkB:"तेज़ चलना",mh_walkB:"इतना तेज़ चलें कि बात करना थोड़ा कठिन लगे।",
+ mv_walkF:"बहुत तेज़ चलना",mh_walkF:"बिना दौड़े जितना तेज़ हो सके चलें।",mv_rest:"आराम",mh_rest:"साँस लें और अगले व्यायाम के लिए तैयार हों।",
+ grocT:"किराने की सूची",grFrom:"आज से",grNext:"अगला हफ़्ता",grPeople:"कितने लोग",grFor:"आपके डाइट प्लान के खाने के लिए, {a} से {b} तक ({n} दिन)।",grFor1:"{a} को आपके डाइट प्लान के खाने के लिए।",
+ grShare:"सूची शेयर करें",grClear:"टिक हटाएँ",grAdd:"अपनी चीज़ जोड़ें",grAddPh:"ख़ुद जोड़ें: साबुन, करी पत्ता…",
+ grNote:"मात्रा खाने वाले हिस्से की है। छिलके, हड्डी और सफ़ाई के लिए थोड़ा ज़्यादा लें। खाना बदलने या नया प्लान बनाने पर यह सूची भी बदल जाती है।",
+ grLeft:"{n} चीज़ें ख़रीदनी बाकी",grAllDone:"सब ख़रीद लिया!",grPpl:"{n} लोग",grSlices:"{n} स्लाइस",
+ gg_veg:"सब्ज़ियाँ",gg_fruit:"फल",gg_grain:"चावल, आटा और अनाज",gg_dal:"दालें",gg_dairy:"दूध, दही और पनीर",gg_meat:"अंडे, चिकन और मछली",
+ gg_oil:"तेल, नारियल और मेवे",gg_pantry:"चाय, कॉफ़ी, चीनी और इमली",gg_spice:"मसाले और नमक (देख लें कि घर में हैं)",gg_other:"अन्य व्यंजन",gg_mine:"मेरी चीज़ें"});
 // serving names in Tamil and Hindi
 const UL={"bowl":["கிண்ணம்","कटोरी"],"small bowl":["சிறிய கிண்ணம்","छोटी कटोरी"],"large bowl":["பெரிய கிண்ணம்","बड़ी कटोरी"],"plate":["தட்டு","प्लेट"],"small plate":["சிறிய தட்டு","छोटी प्लेट"],
  "cup":["கப்","कप"],"glass":["டம்ளர்","गिलास"],"tall glass":["பெரிய டம்ளர்","बड़ा गिलास"],"tablespoon":["மேசைக்கரண்டி","बड़ा चम्मच"],"teaspoon":["தேக்கரண்டி","छोटा चम्मच"],"piece":["துண்டு","पीस"],
@@ -759,7 +987,9 @@ function sampleData(){
 }
 const MEALS=["breakfast","lunch","snacks","dinner"];
 const REM_DEF={breakfast:{on:true,time:"08:30"},lunch:{on:true,time:"13:30"},snacks:{on:false,time:"17:00"},dinner:{on:true,time:"20:30"},water:{on:false,every:2,from:"09:00",to:"21:00"},weight:{on:false,day:0,time:"07:30"}};
-function ensureS(){S.steps=S.steps||{};S.sleep=S.sleep||{};S.meas=S.meas||{};S.badges=S.badges||{};S.favs=S.favs||[];S.myfoods=S.myfoods||{};S.weights=S.weights||{};S.ex=S.ex||{};S.combos=S.combos||[];S.sugar=S.sugar||{};
+function ensureS(){S.wk=Object.assign({plan:null,done:{},hist:[],voice:true},S.wk||{});S.wk.done=S.wk.done||{};S.wk.hist=S.wk.hist||[];
+  S.groc=Object.assign({ppl:1,chk:{},mine:[]},S.groc||{});S.groc.chk=S.groc.chk||{};S.groc.mine=S.groc.mine||[];
+  S.steps=S.steps||{};S.sleep=S.sleep||{};S.meas=S.meas||{};S.badges=S.badges||{};S.favs=S.favs||[];S.myfoods=S.myfoods||{};S.weights=S.weights||{};S.ex=S.ex||{};S.combos=S.combos||[];S.sugar=S.sugar||{};
   S.fast=Object.assign({plan:16,start:null,hist:[],notified:false},S.fast||{});
   S.rem=Object.assign({on:false,fired:{}},S.rem||{});S.rem.fired=S.rem.fired||{};S.rem.items=Object.assign(JSON.parse(JSON.stringify(REM_DEF)),S.rem.items||{});
   S.plan=Object.assign({diet:"v",cuisine:S.lang==="ta"?"s":S.lang==="hi"?"n":"x",style:S.profile?.dm?"dm":"bal",seed:0,swaps:{},logged:{}},S.plan||{});S.plan.swaps=S.plan.swaps||{};S.plan.logged=S.plan.logged||{}}
@@ -815,13 +1045,13 @@ function ring(val,goal){const r=56,C=2*Math.PI*r,pct=Math.min(val/goal,1),over=v
 function macroBar(key,val,goal,color){const pct=Math.min(100,val/goal*100);
   return `<div class="macro"><div class="lbl"><b>${t(key)}</b><span class="num muted">${r0(val)} / ${goal} g</span></div><div class="bar"><i style="width:${pct}%;background:${color}"></i></div></div>`}
 // exercise: MET values (Compendium of Physical Activities); kcal = MET x kg x hours
-const EX=[["walk",3.5],["brisk",4.3],["run",8],["cycle",6.8],["yoga",2.5],["swim",6],["dance",5],["gym",5],["cricket",6],["badminton",5.5],["house",3.3],["skip",11]];
+const EX=[["walk",3.5],["brisk",4.3],["run",8],["cycle",6.8],["yoga",2.5],["swim",6],["dance",5],["gym",5],["cricket",6],["badminton",5.5],["house",3.3],["skip",11],["home",3.8],["stretch",2.3]];
 function burned(k){return(S.ex?.[k]||[]).reduce((a,x)=>a+x.kcal,0)}
 function exerciseCard(k){const L=S.ex[k]||[];
   return `<section class="card"><div class="meal-h"><h3>${t("exercise")}</h3><span class="kc num">${burned(k)} ${t("kcal")}</span></div>
-   ${L.map(x=>`<div class="entry"><div class="nm"><div>${t("ex_"+x.type)}</div><small class="num">${x.min} ${t("minutes")}</small></div><span class="kc">${x.kcal}</span><button class="x" data-exdel="${x.id}" aria-label="Remove">✕</button></div>`).join("")}
+   ${L.map(x=>`<div class="entry"><div class="nm"><div>${x.wk&&WPLANS[x.wk.p]?WPLANS[x.wk.p].em+" "+esc(wkName(x.wk.p)):t("ex_"+x.type)}</div><small class="num">${x.wk&&WPLANS[x.wk.p]?wkWD(x.wk.p,x.wk.i)+" · ":""}${x.min} ${t("minutes")}</small></div><span class="kc">${x.kcal}</span><button class="x" data-exdel="${x.id}" aria-label="Remove">✕</button></div>`).join("")}
    <form class="ask" id="exF" style="margin-top:8px"><select id="exT" aria-label="${t("exercise")}">${EX.map(x=>`<option value="${x[0]}">${t("ex_"+x[0])}</option>`).join("")}</select>
-   <input id="exM" type="number" inputmode="numeric" min="1" placeholder="${t("minutes")}" aria-label="${t("minutes")}"><button>${t("add")}</button></form></section>`}
+   <input id="exM" type="number" inputmode="numeric" min="1" placeholder="${t("minutes")}" aria-label="${t("minutes")}"><button>${t("add")}</button></form>${k===todayKey()?wkTodayChip():""}</section>`}
 let microOpen=false;
 function microCard(k){const {m,cov,kc}=microTotals(k);if(!kc)return"";const G=microGoals();const rows=microOpen?G:G.filter(x=>["iron","calcium","vitc","na","sugar"].includes(x.k));
   return `<section class="card"><div class="meal-h"><h3>${t("micros")}</h3><button class="chip-btn" id="microTog">${microOpen?t("showLess"):t("showAll")}</button></div>
@@ -873,20 +1103,20 @@ function viewToday(){
   $("#dPrev").onclick=()=>{viewDay=shift(-1);render()};$("#dNext").onclick=()=>{if(!isToday){viewDay=shift(1);render()}};$("#dToday")?.addEventListener("click",()=>{viewDay=todayKey();render()});
   $("#exF")?.addEventListener("submit",e=>{e.preventDefault();const ty=$("#exT").value,mn=+$("#exM").value;if(!(mn>0))return;
     const kc=Math.round(EX.find(x=>x[0]===ty)[1]*(S.profile.w||65)*mn/60);(S.ex[k]=S.ex[k]||[]).push({id:uid(),type:ty,min:mn,kcal:kc});save();render();toast(t("added"))});
-  document.querySelectorAll("[data-exdel]").forEach(b=>b.onclick=()=>{S.ex[k]=(S.ex[k]||[]).filter(x=>x.id!==b.dataset.exdel);save();render()});
+  document.querySelectorAll("[data-exdel]").forEach(b=>b.onclick=()=>{wkUnsave((S.ex[k]||[]).find(x=>x.id===b.dataset.exdel)?.wk);S.ex[k]=(S.ex[k]||[]).filter(x=>x.id!==b.dataset.exdel);save();render()});
   document.querySelectorAll("[data-copy]").forEach(b=>b.onclick=()=>{const m=b.dataset.copy;const L2=(S.logs[k]=S.logs[k]||[]);
     Y.filter(e=>e.meal===m).forEach(e=>L2.push({...e,id:uid(),photo:null,at:Date.now()}));S.sample=false;save();render();toast(t("copied"))});
   document.querySelectorAll("[data-snap]").forEach(b=>b.onclick=()=>startSnap(b.dataset.snap));
   document.querySelectorAll("[data-edit]").forEach(b=>b.onclick=()=>openEdit(k,b.dataset.edit));
   document.querySelectorAll("[data-del]").forEach(b=>b.onclick=()=>{S.logs[k]=L.filter(e=>e.id!==b.dataset.del);save();render();toast(t("removed"))});
   document.querySelectorAll("[data-water]").forEach(b=>b.onclick=()=>{const n=+b.dataset.water;S.water[k]=(S.water[k]===n?n-1:n);save();render()});
-  bindTodayExtras(k);bindActivity(k);
+  bindTodayExtras(k);bindActivity(k);bindWkToday();
 }
 function streak(){let n=0;for(let i=0;i<365;i++){if((S.logs[dk(daysAgo(i))]||[]).length)n++;else if(i>0)break}return n}
 function guessMeal(){const h=new Date().getHours();return h<11?"breakfast":h<15?"lunch":h<18?"snacks":"dinner"}
 
 /* ---------- Add food sheet ---------- */
-function closeSheet(){$("#layer").innerHTML=""}
+function closeSheet(){wkStop();$("#layer").innerHTML=""}
 function sheet(html){$("#layer").innerHTML=`<div class="scrim"></div><div class="sheet" role="dialog" aria-modal="true"><div class="sheet-in"><div class="grab"></div>${html}</div></div>`;$(".scrim").onclick=closeSheet}
 function openAdd(meal,photo,aiPhoto,editEntry){
   meal=editEntry?.meal||meal||guessMeal();let q="";const dm=S.profile.dm;
@@ -1536,7 +1766,7 @@ const DM_SUB={tea:"teanosugar",coffee:"coffeenosugar"};
 const SHARE={bal:{breakfast:.25,lunch:.35,snacks:.1,dinner:.3},dm:{breakfast:.25,lunch:.3,snacks:.15,dinner:.3}};
 const COUNT_RE=/piece|dosa|idli|egg|slice|ball|medium|chapati|roti|vada|poori|parantha|paratha|samosa|uttapam|appam|adai|pesarattu|idiyappam|cheela|paniyaram|thepla|dhokla|omelette|kebab|cutlet|tikki/;
 const roundQ=(q,l)=>COUNT_RE.test(l)?Math.max(1,Math.round(q)):Math.max(.5,Math.round(q*4)/4);
-function planDays(){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return Array.from({length:7},(_,i)=>{const x=new Date(d);x.setDate(d.getDate()+i);return dk(x)})}
+function planDays(off=0){const d=new Date();d.setHours(12,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7)+off*7);return Array.from({length:7},(_,i)=>{const x=new Date(d);x.setDate(d.getDate()+i);return dk(x)})}
 function hashStr(s){let h=2166136261;for(let i=0;i<s.length;i++)h=Math.imul(h^s.charCodeAt(i),16777619);return h>>>0}
 function rng(a){return()=>{a=a+0x6D2B79F5|0;let z=Math.imul(a^a>>>15,1|a);z=z+Math.imul(z^z>>>7,61|z)^z;return((z^z>>>14)>>>0)/4294967296}}
 function comboOk(c,P,cu){return{v:"v",e:"ve",n:"ven"}[P.diet].includes(c.d)&&(cu==="x"||c.c==="x"||c.c===cu)&&c.items.every(x=>FOOD[x.id]?.units)}
@@ -1556,15 +1786,15 @@ function planItems(c,T,P,Cb){
   if(dm&&c.meal!=="snacks"){const gap=T-items.reduce((a,x)=>a+kc(x),0),id=P.diet==="v"?(c.meal==="breakfast"?"curd":"paneer"):P.diet==="n"&&c.meal!=="breakfast"?"grilledchicken":"egg",f=FOOD[id];
     if(f&&gap>Math.max(80,T*.2)&&!items.some(x=>x.f.id===id)){const u=f.units[0],per1=nutr(f,u.g).kcal||1;items.push({f,ui:0,q:roundQ(Math.min(gap/per1,id==="egg"?2:1),u.l),main:false})}}
   return items.map(x=>{const g=Math.round(x.f.units[x.ui].g*x.q);return{...x,g,n:nutr(x.f,g)}})}
-function weekPlan(){const P=S.plan,g=goals(),days=planDays(),wk=days[0],sh=SHARE[P.style==="dm"?"dm":"bal"];
+function weekPlan(off=0){const P=S.plan,g=goals(),days=planDays(off),wk=days[0],sh=SHARE[P.style==="dm"?"dm":"bal"];
   const orders={};for(const m of MEALS){const pool=mealPool(m,P);const r=rng(hashStr([wk,m,P.diet,P.cuisine,P.style,P.seed].join("|")));orders[m]=pool.map(c=>[r(),c]).sort((a,b)=>a[0]-b[0]).map(x=>x[1])}
   const mainId=c=>(c.items.find(x=>x.main)||c.items[0]).id;
   return days.map((d,i)=>{const meals={},used=new Set();for(const m of MEALS){const o=orders[m];if(!o.length)continue;let k=i+(P.swaps[`${wk}|${i}|${m}`]||0),c=o[k%o.length];
       if(m!=="snacks"){for(let n=1;n<o.length&&used.has(mainId(c));n++)c=o[(k+n)%o.length];used.add(mainId(c))}
       meals[m]={c,items:planItems(c,g.kcal*sh[m],P,g.c*CARB_SHARE[m])}}return{d,i,meals}})}
 let planSeg="diet",planDay=null;
-function viewPlans(){const seg=`<div class="seg" id="pseg">${[["diet","dietPlan"],["fast","fasting"],["recipes","recipesT"]].map(([k,l])=>`<button data-p="${k}" aria-pressed="${planSeg===k}">${t(l)}</button>`).join("")}</div>`;
-  if(planSeg==="recipes")viewRecipes(seg);else if(planSeg==="fast")viewFast(seg);else viewDiet(seg);
+function viewPlans(){const seg=`<div class="seg" id="pseg">${[["diet","dietPlan"],["workout","workouts"],["fast","fasting"],["recipes","recipesT"]].map(([k,l])=>`<button data-p="${k}" aria-pressed="${planSeg===k}">${t(l)}</button>`).join("")}</div>`;
+  if(planSeg==="recipes")viewRecipes(seg);else if(planSeg==="fast")viewFast(seg);else if(planSeg==="workout")viewWorkouts(seg);else viewDiet(seg);
   $("#pseg").onclick=e=>{const b=e.target.closest("button");if(!b)return;planSeg=b.dataset.p;viewPlans()}}
 function viewDiet(seg){const P=S.plan;
   if(!dbReady&&!dbFailed){$("#view").innerHTML=seg+`<div class="pick"><div class="small muted">${t("planLoading")}</div><div class="bar"><i class="loading"></i></div></div>`;
@@ -1576,7 +1806,7 @@ function viewDiet(seg){const P=S.plan;
   const tot={kcal:0,p:0,c:0};Object.values(D.meals).forEach(M=>M.items.forEach(it=>{tot.kcal+=it.n.kcal;tot.p+=it.n.p;tot.c+=it.n.c}));
   const lab=it=>{const u=it.f.units[it.ui];return /^\d+ ?g$/.test(u.l)?`${it.g} g`:`${frac(it.q)} × ${ul(u.l)} · ${it.g} g`};
   $("#view").innerHTML=seg+`<section class="card optrow">${opt("diet",[["v","planVeg"],["e","planEgg"],["n","planNonveg"]])}${opt("cuisine",[["s","planSouth"],["n","planNorth"],["x","planMix"]])}${opt("style",[["bal","planBal"],["hp","planHp"],["dm","planDm"]])}
-     <div><button class="chip-btn" id="newPlan">↻ ${t("newPlan")}</button></div></section>
+     <div class="row-btns"><button class="chip-btn" id="newPlan">↻ ${t("newPlan")}</button><button class="chip-btn primary" id="grocBtn">🛒 ${t("grocT")}</button></div></section>
    <div class="days">${W.map(x=>{const dd=new Date(x.d+"T12:00");return `<button data-day="${x.d}" aria-pressed="${x.d===D.d}"><span>${x.d===tk?t("today"):dd.toLocaleDateString(locale(),{weekday:"short"})}</span><b class="num">${dd.getDate()}</b></button>`}).join("")}</div>
    <section class="card"><div class="meal-h"><h3>${t("planDay")}</h3><span class="kc num">${r0(tot.kcal)} / ${g.kcal} ${t("kcal")}</span></div>
      <div class="small muted num">${t("protein")} ${r0(tot.p)} g · ${t("carbs")} ${r0(tot.c)}${dmv?` / ${g.c}`:""} g</div>
@@ -1588,7 +1818,7 @@ function viewDiet(seg){const P=S.plan;
    <div class="note">${t("planNote").replace("{k}",g.kcal)}${P.style==="dm"?"<br><br>"+t("planDmNote"):""}</div>`;
   document.querySelectorAll("[data-opt]").forEach(el=>el.onclick=e=>{const b=e.target.closest("button");if(!b)return;P[el.dataset.opt]=b.dataset.v;if(el.dataset.opt==="diet")P.dietSet=true;P.swaps={};save();viewPlans()});
   {const ds=$(".days"),sb=ds.querySelector('[aria-pressed="true"]');if(sb&&ds.scrollWidth>ds.clientWidth)ds.scrollLeft+=sb.getBoundingClientRect().left-ds.getBoundingClientRect().left-(ds.clientWidth-sb.offsetWidth)/2}
-  $("#newPlan").onclick=()=>{P.seed=(P.seed||0)+1;P.swaps={};save();viewPlans()};
+  $("#grocBtn").onclick=openGrocery;$("#newPlan").onclick=()=>{P.seed=(P.seed||0)+1;P.swaps={};save();viewPlans()};
   document.querySelectorAll("[data-day]").forEach(b=>b.onclick=()=>{planDay=b.dataset.day;viewPlans()});
   document.querySelectorAll("[data-swap]").forEach(b=>b.onclick=()=>{const k=`${wk}|${D.i}|${b.dataset.swap}`;P.swaps[k]=(P.swaps[k]||0)+1;save();viewPlans()});
   const logM=m=>{const L=(S.logs[D.d]=S.logs[D.d]||[]);D.meals[m].items.forEach(it=>L.push(entryFrom(it.f,{mode:"serv",ui:it.ui,size:"m",qty:it.q,oil:"normal"},m)));P.logged[`${D.d}|${m}`]=1};
@@ -1951,7 +2181,7 @@ function topFoodsCard(W){const A={};let tot=0,su=0,na=0;
    ${TN.length?`<div class="small" style="margin-top:6px"><b>${t("topSalt")}:</b> ${TN.map(a=>`${nm(a)} ${pc(a.na,na)}`).join(", ")}</div>`:""}</section>`}
 
 /* badges */
-const BADGES=[["first","🌱"],["s3","🔥"],["s7","🏅"],["s30","🏆"],["p5","💪"],["w7","💧"],["k10","🚶"],["ex5","🏃"],["sl5","😴"],["meas","📏"],["kg1","⚖️"],["kg5","🎯"],["fast5","⏳"],["sc80","⭐"],["ph10","📷"]];
+const BADGES=[["first","🌱"],["s3","🔥"],["s7","🏅"],["s30","🏆"],["p5","💪"],["w7","💧"],["k10","🚶"],["ex5","🏃"],["sl5","😴"],["meas","📏"],["kg1","⚖️"],["kg5","🎯"],["fast5","⏳"],["sc80","⭐"],["ph10","📷"],["wk1","🏋️"],["wk10","🎖️"],["wkplan","🥇"]];
 function badgeTest(id){const days=()=>Object.keys(S.logs).filter(d=>(S.logs[d]||[]).length);
   switch(id){
     case"first":return days().length>0;
@@ -1966,7 +2196,10 @@ function badgeTest(id){const days=()=>Object.keys(S.logs).filter(d=>(S.logs[d]||
       return E.length>=2&&E[0][1]-E[E.length-1][1]>=(id==="kg1"?1:5)}
     case"fast5":return S.fast.hist.filter(h=>(h.e-h.s)/36e5>=h.g).length>=5;
     case"sc80":return days().some(d=>d<todayKey()&&(dayScore(d)?.total||0)>=80);
-    case"ph10":return Object.values(S.logs).flat().filter(e=>e.photo).length>=10}
+    case"ph10":return Object.values(S.logs).flat().filter(e=>e.photo).length>=10;
+    case"wk1":return S.wk.hist.length>=1;
+    case"wk10":return S.wk.hist.filter(h=>h.full).length>=10;
+    case"wkplan":return Object.keys(WPLANS).some(p=>wkDoneN(p)>=wkTotal(p))}
   return false}
 function checkBadges(){if(S.sample)return;const nw=BADGES.filter(([id])=>!S.badges[id]&&badgeTest(id));if(!nw.length)return;
   nw.forEach(([id])=>S.badges[id]=todayKey());save();
@@ -2005,7 +2238,8 @@ async function shareDay(k){const g=goals(),tt=totals(k),L=S.logs[k]||[],sc=daySc
   const more=[`💧 ${S.water[k]||0}/${waterG()} ${t("glasses")}`];if(S.steps[k])more.push(`👣 ${(+S.steps[k]).toLocaleString(LC)} ${t("stepsW")}`);if(sl?.h)more.push(`😴 ${sl.h} ${t("hShort")}`);
   lines.push(more.join(" · "));if(sc)lines.push(`⭐ ${t("dayScore")}: ${sc.total}/100`);lines.push("");
   MEALS.forEach(m=>{const E=L.filter(e=>e.meal===m);if(E.length)lines.push(`${t(m)}: ${E.map(e=>fname(foodOf(e))).join(", ")}`)});
-  lines.push("",`${t("madeWith")} ${location.origin+location.pathname}`);const text=lines.join("\n");
+  lines.push("",`${t("madeWith")} ${location.origin+location.pathname}`);return shareText(lines.join("\n"))}
+async function shareText(text){
   if(navigator.share){try{await navigator.share({text});return}catch(e){if(e&&e.name==="AbortError")return}}
   try{await navigator.clipboard.writeText(text);toast(t("copiedShare"))}catch(e){window.open("https://wa.me/?text="+encodeURIComponent(text),"_blank","noopener")}}
 function aiMore(k){const o={},sc=dayScore(k),sl=S.sleep[k],m=measLatest().o,p=S.profile;
@@ -2015,7 +2249,253 @@ function aiMore(k){const o={},sc=dayScore(k),sl=S.sleep[k],m=measLatest().o,p=S.
   if(m.waist)o.body={waist_cm:m.waist,body_fat_pct:m.fat||navyFat(m)};
   if(burned(k))o.exercise_kcal_today=burned(k);
   if(p.macro&&p.macro!=="bal")o.macro_split=p.macro;
+  if(S.wk.plan&&WPLANS[S.wk.plan])o.workout_plan={name:T.en["wp_"+S.wk.plan],done:wkDoneN(S.wk.plan),of:wkTotal(S.wk.plan)};
   return o}
+
+/* grocery data, made by tools/food-data/build_grocery.py */
+// grocery items: [English, Tamil, Hindi, shop group, grams per piece (0 = by weight, -1 = by volume)]
+const GITEMS={rice:["Rice", "அரிசி (பச்சரிசி)", "चावल", "grain", 0],idli_rice:["Idli rice / boiled rice", "இட்லி அரிசி / புழுங்கல் அரிசி", "इडली चावल / उबला चावल", "grain", 0],red_rice:["Brown or red rice", "கைக்குத்தல் / சிவப்பு அரிசி", "ब्राउन या लाल चावल", "grain", 0],atta:["Wheat flour (atta)", "கோதுமை மாவு", "गेहूं का आटा", "grain", 0],rava:["Rava (semolina)", "ரவை", "सूजी (रवा)", "grain", 0],ragi:["Ragi flour", "கேழ்வரகு மாவு", "रागी आटा", "grain", 0],samai:["Samai (little millet)", "சாமை", "कुटकी (सामा)", "grain", 0],varagu:["Varagu (kodo millet)", "வரகு", "कोदो", "grain", 0],poha:["Poha / aval", "அவல்", "पोहा", "grain", 0],oats:["Rolled oats", "ஓட்ஸ்", "ओट्स", "grain", 0],bread:["Whole wheat bread (slices)", "கோதுமை பிரெட் (துண்டுகள்)", "आटा ब्रेड (स्लाइस)", "grain", 30],toor:["Toor dal", "துவரம் பருப்பு", "अरहर (तूर) दाल", "dal", 0],moong:["Moong dal (yellow)", "பாசிப் பருப்பு", "मूंग दाल (धुली)", "dal", 0],urad:["Urad dal", "உளுத்தம் பருப்பு", "उड़द दाल", "dal", 0],chana_dal:["Chana dal", "கடலைப் பருப்பு", "चना दाल", "dal", 0],pottukadalai:["Roasted gram (pottukadalai)", "பொட்டுக்கடலை", "भुना चना (दालिया)", "dal", 0],besan:["Gram flour (besan)", "கடலை மாவு", "बेसन", "dal", 0],chickpeas:["Chickpeas (chana)", "கொண்டைக்கடலை", "चना (छोले)", "dal", 0],green_moong:["Whole green moong", "பச்சைப் பயறு", "साबुत हरी मूंग", "dal", 0],rajma:["Rajma", "ராஜ்மா", "राजमा", "dal", 0],onion:["Onion", "பெரிய வெங்காயம்", "प्याज़", "veg", 0],small_onion:["Small onion (shallots)", "சின்ன வெங்காயம்", "छोटा प्याज़", "veg", 0],tomato:["Tomato", "தக்காளி", "टमाटर", "veg", 0],potato:["Potato", "உருளைக்கிழங்கு", "आलू", "veg", 0],carrot:["Carrot", "கேரட்", "गाजर", "veg", 0],beans:["Beans", "பீன்ஸ்", "बीन्स", "veg", 0],cabbage:["Cabbage", "முட்டைக்கோஸ்", "पत्तागोभी", "veg", 0],brinjal:["Brinjal", "கத்தரிக்காய்", "बैंगन", "veg", 0],drumstick:["Drumstick", "முருங்கைக்காய்", "सहजन (ड्रमस्टिक)", "veg", 0],pumpkin:["Yellow pumpkin", "பரங்கிக்காய்", "कद्दू", "veg", 0],ash_gourd:["Ash gourd", "வெண்பூசணி", "पेठा (सफ़ेद कद्दू)", "veg", 0],peas:["Green peas", "பச்சைப் பட்டாணி", "हरी मटर", "veg", 0],cucumber:["Cucumber", "வெள்ளரிக்காய்", "खीरा", "veg", 0],spinach:["Spinach (palak)", "பசலைக் கீரை", "पालक", "veg", 0],greens:["Greens (keerai)", "கீரை", "साग", "veg", 0],raw_banana:["Raw banana", "வாழைக்காய்", "कच्चा केला", "veg", 0],yam:["Yam", "சேனைக்கிழங்கு", "सूरन (जिमीकंद)", "veg", 0],chow_chow:["Chow chow", "சௌசௌ", "चाउ-चाउ (चायोट)", "veg", 0],mixed_veg:["Vegetables of your choice (beans, carrot, cabbage…)", "விரும்பிய காய்கறிகள் (பீன்ஸ், கேரட், முட்டைக்கோஸ்…)", "अपनी पसंद की सब्ज़ियाँ (बीन्स, गाजर, पत्तागोभी…)", "veg", 0],green_chilli:["Green chillies", "பச்சை மிளகாய்", "हरी मिर्च", "veg", 0],ginger:["Ginger", "இஞ்சி", "अदरक", "veg", 0],garlic:["Garlic", "பூண்டு", "लहसुन", "veg", 0],coriander:["Coriander leaves", "கொத்தமல்லித் தழை", "हरा धनिया", "veg", 0],mint:["Mint leaves", "புதினா", "पुदीना", "veg", 0],lemon:["Lemons", "எலுமிச்சை", "नींबू", "veg", 15],banana:["Bananas", "வாழைப்பழம்", "केले", "fruit", 118],apple:["Apples", "ஆப்பிள்", "सेब", "fruit", 182],guava:["Guavas", "கொய்யா", "अमरूद", "fruit", 100],papaya:["Papaya", "பப்பாளி", "पपीता", "fruit", 0],milk:["Milk", "பால்", "दूध", "dairy", -1],curd:["Curd", "தயிர்", "दही", "dairy", 0],paneer:["Paneer", "பனீர்", "पनीर", "dairy", 0],ghee:["Ghee", "நெய்", "घी", "dairy", 0],butter:["Butter", "வெண்ணெய்", "मक्खन", "dairy", 0],cream:["Fresh cream", "கிரீம்", "क्रीम (मलाई)", "dairy", 0],eggs:["Eggs", "முட்டை", "अंडे", "meat", 50],chicken:["Chicken", "கோழிக்கறி (சிக்கன்)", "चिकन", "meat", 0],fish:["Fish", "மீன்", "मछली", "meat", 0],oil:["Cooking oil", "சமையல் எண்ணெய்", "खाना पकाने का तेल", "oil", -1],coconut_oil:["Coconut oil", "தேங்காய் எண்ணெய்", "नारियल तेल", "oil", -1],coconut:["Coconut", "தேங்காய்", "नारियल", "oil", 250],peanuts:["Groundnuts", "வேர்க்கடலை", "मूंगफली", "oil", 0],almonds:["Almonds", "பாதாம்", "बादाम", "oil", 0],cashew:["Cashews", "முந்திரி", "काजू", "oil", 0],tamarind:["Tamarind", "புளி", "इमली", "pantry", 0],sugar:["Sugar", "சர்க்கரை", "चीनी", "pantry", 0],tea:["Tea powder", "டீத்தூள்", "चाय पत्ती", "pantry", 0],coffee:["Coffee powder", "காபித்தூள்", "कॉफ़ी पाउडर", "pantry", 0],mustard:["Mustard seeds", "கடுகு", "राई (सरसों)", "spice", 0],cumin:["Cumin seeds", "சீரகம்", "जीरा", "spice", 0],pepper:["Black pepper", "மிளகு", "काली मिर्च", "spice", 0],red_chilli:["Red chillies / chilli powder", "காய்ந்த மிளகாய் / மிளகாய்த் தூள்", "लाल मिर्च / मिर्च पाउडर", "spice", 0],coriander_seed:["Coriander seeds / powder", "தனியா / மல்லித் தூள்", "धनिया (साबुत / पाउडर)", "spice", 0],turmeric:["Turmeric powder", "மஞ்சள் தூள்", "हल्दी", "spice", 0],fenugreek:["Fenugreek seeds", "வெந்தயம்", "मेथी दाना", "spice", 0],hing:["Asafoetida (hing)", "பெருங்காயம்", "हींग", "spice", 0],cardamom:["Cardamom", "ஏலக்காய்", "इलायची", "spice", 0],cloves:["Cloves", "கிராம்பு", "लौंग", "spice", 0],curry_leaves:["Curry leaves", "கறிவேப்பிலை", "करी पत्ता", "spice", 0],garam:["Garam masala", "கரம் மசாலா", "गरम मसाला", "spice", 0],salt:["Salt", "உப்பு", "नमक", "spice", 0]};
+// raw ingredients to buy per 100 g of each cooked dish (after | : spices and salt, no amounts)
+const GDISH={idli:"idli_rice:33.3,urad:8.3|fenugreek,salt",sambar:"toor:11.3,drumstick:7.6,brinjal:7.6,small_onion:7.6,tomato:7.6,pumpkin:7.6,tamarind:2.3,oil:2.3,chana_dal:0.5|coriander_seed,curry_leaves,fenugreek,hing,mustard,red_chilli,salt,turmeric",chutney:"coconut:43.4,pottukadalai:8.7,green_chilli:3.5,oil:2.2,ginger:1.3,urad:0.9|curry_leaves,mustard,salt",dosa:"idli_rice:30.6,urad:7.6,oil:3.7|fenugreek,salt",pongal:"rice:18.1,moong:9.0,ghee:3.6,cashew:1.8,ginger:0.9|cumin,curry_leaves,pepper,salt",AN_pesarattu:"green_moong:40.6,onion:10.2,rice:6.1,oil:5.1,ginger:2.0,green_chilli:1.6|cumin,salt",AN_adai:"rice:22.6,chana_dal:11.3,toor:11.3,onion:11.3,oil:6.8,urad:5.6,ginger:1.1|curry_leaves,red_chilli,salt",AN_avial:"coconut:13.6,drumstick:11.3,carrot:11.3,beans:11.3,raw_banana:11.3,yam:11.3,ash_gourd:11.3,curd:11.3,coconut_oil:3.4,green_chilli:1.1|cumin,curry_leaves,salt",AN_ragi_dosa:"ragi:22.8,onion:9.1,rice:6.8,curd:6.8,rava:4.6,oil:4.6,green_chilli:1.1|salt",upma:"rava:23.4,onion:11.7,mixed_veg:9.4,oil:3.5,green_chilli:1.2,ginger:0.7,urad:0.7,chana_dal:0.7|curry_leaves,mustard,salt",AN_idiyappam:"rice:41.5,coconut_oil:1.0|salt",AN_veg_kurma:"potato:15.2,onion:12.1,tomato:12.1,carrot:10.6,beans:10.6,peas:9.1,coconut:9.1,oil:3.8,cashew:1.5,ginger:0.8,garlic:0.8|red_chilli,salt",appam:"rice:38.0,coconut:11.4,sugar:1.9,oil:1.1|salt",AN_egg_curry_home:"eggs:45.6,onion:18.2,tomato:18.2,coconut:4.6,oil:3.8,ginger:0.8,garlic:0.8|coriander_seed,red_chilli,salt,turmeric",BFP152:"rice:10.0,idli_rice:10.0,urad:6.0,cabbage:5.0,tomato:5.0,carrot:5.0,onion:5.0,oil:3.0,butter:2.8,green_chilli:1.3|curry_leaves,fenugreek,salt",oats:"milk:59.6,oats:11.9|",almonds:"almonds:100.0|",omelette:"eggs:83.4,onion:12.5,tomato:8.3,oil:4.2,green_chilli:1.7|salt",bread:"bread:100.0|",tea:"milk:46.6,sugar:6.5,tea:1.9|",egg:"eggs:100.0|",milk:"milk:100.0|",paratha:"atta:60.0,oil:7.2|salt",curd:"curd:100.0|",poha:"poha:23.0,onion:11.5,peanuts:3.5,oil:3.5,green_chilli:1.2,lemon:1.2|curry_leaves,mustard,salt,turmeric",OSR100:"besan:40.6,onion:12.2,tomato:10.1,ginger:2.6,coriander:1.6,oil:1.5,green_chilli:1.2|red_chilli,salt,turmeric",BFP046:"potato:35.7,moong:27.5,onion:13.7,green_chilli:7.3,coriander:5.5,oil:5.5,lemon:4.4,urad:2.7,ginger:1.6|cumin,curry_leaves,hing,salt,turmeric",ASC474:"besan:50.8,curd:50.8,ginger:2.1,oil:1.7,green_chilli:1.1,coriander:0.7|mustard,salt",rice:"rice:35.9|",poriyal:"mixed_veg:89.5,coconut:7.5,oil:3.0,green_chilli:1.2,urad:0.9|curry_leaves,mustard,salt",AN_brown_rice:"red_rice:31.9|",AN_beans_poriyal:"beans:89.9,coconut:9.0,oil:3.6,urad:1.1|curry_leaves,mustard,red_chilli,salt",rasam:"tomato:32.4,toor:3.2,tamarind:2.2,garlic:1.1,ghee:1.1,coriander:0.6|cumin,curry_leaves,hing,mustard,pepper,salt",kootu:"chow_chow:66.3,moong:13.3,coconut:8.0,green_chilli:1.3,oil:1.3|cumin,curry_leaves,hing,mustard,salt,turmeric",buttermilk:"curd:32.2,ginger:0.5|curry_leaves,salt",AN_samai_rice:"samai:30.1|",AN_keerai_masiyal:"greens:96.1,moong:11.5,oil:1.9,garlic:1.9,green_chilli:1.2|cumin,salt",AN_varagu_rice:"varagu:30.1|",AN_mor_kuzhambu:"curd:53.1,ash_gourd:17.7,coconut:7.1,coconut_oil:1.8,green_chilli:0.9,ginger:0.9,toor:0.9|cumin,curry_leaves,hing,mustard,salt,turmeric",AN_cabbage_poriyal:"cabbage:106.8,coconut:8.9,oil:3.6,green_chilli:1.4,urad:1.1,chana_dal:1.1|mustard,salt",ragi:"ragi:41.6|salt",curdrice:"curd:48.2,rice:19.3,milk:9.6,oil:1.0,green_chilli:0.6,ginger:0.6|curry_leaves,mustard,salt",fishcurry:"fish:50.1,small_onion:12.5,tomato:12.5,tamarind:3.8,oil:3.8,garlic:1.9|coriander_seed,fenugreek,red_chilli,salt,turmeric",AN_meen_kuzhambu:"fish:45.3,small_onion:11.3,tomato:11.3,tamarind:3.4,oil:3.4,garlic:1.7|coriander_seed,fenugreek,red_chilli,salt,turmeric",chickencurry:"chicken:50.2,onion:15.1,tomato:15.1,oil:3.0,ginger:1.0,garlic:1.0|coriander_seed,red_chilli,salt,turmeric",salad:"cucumber:75.2,carrot:37.6,tomato:12.5,lemon:3.8|salt",chapati:"atta:75.6,oil:2.3|salt",dal:"toor:22.8,tomato:13.7,onion:11.4,ghee:3.4,garlic:1.8|cumin,red_chilli,salt,turmeric",sabzi:"mixed_veg:109.8,onion:18.3,tomato:18.3,oil:5.5,ginger:1.1,garlic:1.1|coriander_seed,cumin,red_chilli,salt,turmeric",rajma:"rajma:28.0,tomato:22.4,onion:16.8,oil:4.2,ginger:1.4,garlic:1.4|cumin,garam,red_chilli,salt,turmeric",chana:"chickpeas:30.3,tomato:30.3,onion:24.2,oil:5.0,ginger:1.6,garlic:1.4|coriander_seed,cumin,garam,red_chilli,salt",ASC273:"curd:81.7,cucumber:40.9,green_chilli:1.4|cumin,red_chilli,salt",palak:"spinach:89.0,paneer:35.6,onion:14.2,tomato:14.2,cream:5.3,oil:3.6,ginger:1.8,garlic:1.8,green_chilli:1.1|cumin,garam,salt",khichdi:"rice:16.5,moong:11.0,mixed_veg:11.0,ghee:2.8,ginger:0.8|cumin,salt,turmeric",vegbiryani:"rice:22.6,onion:11.3,curd:9.0,potato:7.5,tomato:7.5,carrot:6.0,beans:6.0,peas:4.5,oil:3.0,ghee:1.5,ginger:1.1,garlic:1.1,mint:0.8,coriander:0.8|cardamom,cloves,garam,pepper,red_chilli,salt",chickenbiryani:"chicken:28.7,rice:17.2,onion:8.6,tomato:5.7,curd:5.7,oil:2.3,ghee:1.1,ginger:0.9,garlic:0.9,mint:0.6,coriander:0.6|cardamom,cloves,garam,red_chilli,salt",sundal:"chickpeas:27.9,coconut:5.6,oil:1.4|curry_leaves,hing,mustard,red_chilli,salt",peanuts:"peanuts:100.0|",guava:"guava:100.0|",sprouts:"green_moong:28.8,onion:17.3,tomato:17.3,cucumber:17.3,lemon:2.9|salt",banana:"banana:100.0|",apple:"apple:100.0|",papaya:"papaya:100.0|",AN_ragi_koozh:"curd:22.1,ragi:6.6,onion:4.4|salt",AN_wheat_dosa:"atta:35.6,onion:7.1,rice:4.8,oil:4.8,green_chilli:0.7|salt",AN_tomato_chutney:"tomato:126.6,onion:25.3,oil:8.4,garlic:2.1|red_chilli,salt",grilledchicken:"chicken:132.3,oil:3.3|pepper,red_chilli,salt",AN_chicken_curry_home:"chicken:59.4,onion:17.8,tomato:17.8,oil:3.6,ginger:1.2,garlic:1.2|coriander_seed,red_chilli,salt,turmeric",AN_egg_podimas:"eggs:86.3,onion:23.0,oil:4.6,green_chilli:2.3|salt,turmeric",paneer:"paneer:100.0|",teanosugar:"milk:36.6,tea:1.5|",coffeenosugar:"milk:50.3,coffee:1.5|",coffee:"milk:72.8,sugar:5.1,coffee:2.2|"};
+
+/* ---------- workout plans: walking, chair moves, home workouts and yoga, with a timer and voice; saved to exercise ---------- */
+// moves: [MET, t = timed or r = count, 1 = each side, emoji]. MET values from the Compendium of Physical Activities:
+// body-weight exercise at moderate effort 3.8, fast or jumping 8, stretching 2.3, hatha yoga 2.5, walking 3 / 4.3 / 5
+const MV={march:[3.5,"t",0,"🚶"],armc:[2.5,"t",0,"🙆"],stepjack:[4,"t",0,"🙌"],jack:[8,"t",0,"⭐"],squat:[3.8,"r",0,"🦵"],chairsq:[3.5,"r",0,"🪑"],
+ wallpu:[3.5,"r",0,"🧱"],kneepu:[3.8,"r",0,"💪"],pushup:[3.8,"r",0,"💪"],lunge:[3.8,"r",1,"🦵"],bridge:[3.5,"r",0,"🌉"],kplank:[3,"t",0,"🧎"],
+ plank:[3.8,"t",0,"📏"],splank:[3.8,"t",1,"📐"],birddog:[2.8,"r",1,"🐕"],superman:[3,"r",0,"🦸"],climber:[8,"t",0,"⛰️"],highknee:[8,"t",0,"🏃"],
+ kneelift:[3.5,"t",0,"🦵"],calf:[2.8,"r",0,"🦶"],crunch:[3.8,"r",0,"🔄"],deadbug:[2.8,"r",1,"🐞"],seatkl:[2.5,"t",0,"🪑"],shroll:[2.3,"t",0,"🙆"],
+ neck:[2.3,"t",0,"🙂"],hamstr:[2.3,"t",0,"🤸"],quad:[2.3,"t",1,"🤸"],catcow:[2.5,"t",0,"🐈"],child:[2.3,"t",0,"🧎"],cobra:[2.5,"t",0,"🐍"],
+ tada:[2.5,"t",0,"🧍"],tree:[2.5,"t",1,"🌳"],triangle:[2.5,"t",1,"🔺"],warrior:[3,"t",1,"🧘"],surya:[3.5,"r",0,"☀️"],pawan:[2.3,"t",0,"🧘"],
+ anulom:[1.5,"t",0,"🌬️"],shava:[1.3,"t",0,"😌"],walkE:[3,"t",0,"🚶"],walkB:[4.3,"t",0,"🚶"],walkF:[5,"t",0,"🏃"],rest:[1.5,"t",0,"⏸️"]};
+// plans: days a week, weeks, how the workout is saved in exercise, level. A session is a warm-up, the main moves for some rounds
+// (rounds, size and rest change each week), then a cool-down. The walking plan is timed walks that get longer.
+const WALKS=b=>[["walkE",300],...(b?[["walkB",b]]:Array.from({length:5},()=>[["walkB",240],["walkF",60]]).flat()),["walkE",300]];
+const WPLANS={
+ walk:{em:"🚶",dpw:5,wk:4,type:"brisk",lvl:0,walk:[WALKS(600),WALKS(900),WALKS(1200),WALKS(0)]},
+ chair:{em:"🪑",dpw:5,wk:4,type:"stretch",lvl:0,warm:[["neck",30],["shroll",30]],cool:[["hamstr",30],["anulom",60]],
+  days:[[["seatkl",40],["chairsq",8],["wallpu",8],["calf",10],["march",40]],[["seatkl",40],["chairsq",8],["wallpu",8],["kneelift",30],["calf",10]]],
+  rounds:[1,1,2,2],grow:[1,1.25,1,1.25],rest:[20,20,20,20]},
+ start:{em:"🏠",dpw:3,wk:4,type:"home",lvl:1,warm:[["march",60],["armc",30],["stepjack",45]],cool:[["hamstr",30],["quad",20],["child",30]],
+  days:[[["squat",10],["wallpu",10],["bridge",12],["kplank",20],["kneelift",30],["birddog",6]],
+   [["chairsq",10],["wallpu",12],["calf",15],["deadbug",6],["superman",8],["kplank",20]],
+   [["squat",12],["kneepu",6],["lunge",6],["bridge",12],["stepjack",40],["birddog",6]]],
+  rounds:[2,2,3,3],grow:[1,1.2,1.2,1.4],rest:[30,25,25,20]},
+ yoga:{em:"🧘",dpw:5,wk:4,type:"yoga",lvl:1,warm:[["tada",30],["neck",30],["shroll",30]],cool:[["anulom",120],["shava",120]],
+  days:[[["surya",3],["tree",20],["triangle",20],["warrior",20],["catcow",45],["cobra",20],["child",30]],
+   [["catcow",45],["cobra",20],["bridge",8],["pawan",30],["hamstr",30],["child",30],["surya",2]]],
+  rounds:[1,1,1,1],grow:[1,1.25,1.5,1.75],rest:[10,10,10,10]},
+ strong:{em:"💪",dpw:4,wk:4,type:"home",lvl:2,warm:[["march",45],["armc",30],["jack",45]],cool:[["hamstr",30],["quad",20],["cobra",20],["child",30]],
+  days:[[["squat",15],["lunge",10],["bridge",15],["calf",20],["highknee",30],["splank",20]],
+   [["pushup",8],["superman",12],["plank",30],["climber",30],["crunch",15],["deadbug",8]],
+   [["jack",40],["squat",15],["pushup",8],["highknee",30],["climber",30],["plank",30]],
+   [["lunge",10],["kneepu",12],["bridge",15],["splank",20],["birddog",10],["crunch",15]]],
+  rounds:[3,3,3,4],grow:[1,1.15,1.3,1.3],rest:[20,20,15,15]}};
+const WORDER=["walk","chair","start","yoga","strong"];
+function wkSession(pid,i){const P=WPLANS[pid],w=Math.floor(i/P.dpw),d=i%P.dpw;
+  if(P.walk)return{w,d,R:1,steps:P.walk[w].map(([m,n])=>({m,n,ph:"m",r:0}))};
+  const g=P.grow[w],R=P.rounds[w],rest=P.rest[w],main=P.days[d%P.days.length],steps=[];
+  const amt=(m,n)=>MV[m][1]==="r"?Math.max(1,Math.round(n*g)):Math.max(10,Math.round(n*g/5)*5);
+  P.warm.forEach(([m,n])=>steps.push({m,n,ph:"w"}));
+  for(let r=0;r<R;r++)main.forEach(([m,n],j)=>{steps.push({m,n:amt(m,n),ph:"m",r});const last=j===main.length-1;
+    if(!(r===R-1&&last))steps.push({m:"rest",n:last?Math.max(45,rest*2):rest,ph:"m",r})});
+  P.cool.forEach(([m,n])=>steps.push({m,n,ph:"c"}));
+  return{w,d,R,steps}}
+// seconds a step takes: timed moves as set (both sides for each-side moves), counted moves about 3.5 s each, a sun salutation round 1 minute
+const stepSec=s=>{const M=MV[s.m];return(M[1]==="r"?s.n*(s.m==="surya"?60:3.5):s.n)*(M[2]?2:1)};
+const wkTotal=pid=>WPLANS[pid].dpw*WPLANS[pid].wk;
+const wkMins=(pid,i)=>Math.max(1,Math.round(wkSession(pid,i).steps.reduce((a,s)=>a+stepSec(s),0)/60));
+const wkKcal=(steps,secs)=>{const kg=S.profile.w||65;return Math.round(steps.reduce((a,s,j)=>a+MV[s.m][0]*kg*(secs[j]||0)/3600,0))};
+const wkDoneN=pid=>Object.keys(S.wk.done).filter(k=>k.split(":")[0]===pid).length;
+function wkNext(pid){for(let i=0;i<wkTotal(pid);i++)if(!S.wk.done[`${pid}:${i}`])return i;return -1}
+const wkName=pid=>t("wp_"+pid);
+const wkWD=(pid,i)=>{const P=WPLANS[pid];return t("wkWD").replace("{w}",Math.floor(i/P.dpw)+1).replace("{d}",i%P.dpw+1)};
+function wkWeekCount(pid){const d=new Date();d.setHours(0,0,0,0);d.setDate(d.getDate()-((d.getDay()+6)%7));return S.wk.hist.filter(h=>h.full&&h.p===pid&&h.at>=d.getTime()).length}
+const mmss=n=>`${Math.floor(n/60)}:${String(Math.floor(n%60)).padStart(2,"0")}`;
+function amtLabel(s){const M=MV[s.m],each=M[2]?" · "+t("wkEach"):"";
+  if(M[1]==="r")return t(s.m==="surya"?"wkRoundsN":"wkTimes").replace("{n}",s.n)+each;
+  return(s.n>=120&&s.n%60===0?t("wkMinN").replace("{n}",s.n/60):t("wkSec").replace("{n}",s.n))+each}
+const wkYt=m=>T.en["mv_"+m].replace(/[()]/g,"")+" how to do"+(S.lang==="ta"?" in tamil":S.lang==="hi"?" in hindi":"");
+function wkRange(pid){const m=Array.from({length:wkTotal(pid)},(_,i)=>wkMins(pid,i));const a=Math.min(...m),b=Math.max(...m);return a===b?`${a}`:`${a}–${b}`}
+
+function viewWorkouts(seg){const W=S.wk,pid=W.plan&&WPLANS[W.plan]?W.plan:null;
+  let html=seg+`<div class="small muted wk-intro">${t("wkIntro")}</div>`;
+  if(pid){const P=WPLANS[pid],n=wkTotal(pid),dn=wkDoneN(pid),nx=wkNext(pid),today=W.hist.some(h=>h.full&&h.p===pid&&dk(h.at)===todayKey());
+    html+=`<section class="card"><div class="meal-h"><h3>${P.em} ${esc(wkName(pid))}</h3><span class="kc num">${dn} / ${n}</span></div>
+     <div class="bar" style="margin:8px 0"><i style="width:${dn/n*100}%;background:var(--good)"></i></div>
+     <div class="small muted num">${t("wkThisWeek").replace("{n}",wkWeekCount(pid)).replace("{d}",P.dpw)}</div>
+     ${nx<0?`<div style="margin-top:10px;font-weight:600;color:var(--good)">🏆 ${t("wkFinished")}</div><button class="btn" id="wkRestart" style="margin-top:10px">↻ ${t("wkRestart")}</button>`
+       :`<button class="btn" id="wkStart" style="margin-top:10px">▶ ${wkWD(pid,nx)} · ${t("wkMin").replace("{m}",wkMins(pid,nx))}</button>${today?`<div class="small muted" style="margin-top:6px">✓ ${t("wkDoneToday")}</div>`:""}`}
+     <div class="wk-grid">${Array.from({length:P.wk},(_,w)=>`<div class="wk-row"><span class="small muted">${t("wkWeek").replace("{w}",w+1)}</span>${Array.from({length:P.dpw},(_,d)=>{const i=w*P.dpw+d,ok=W.done[`${pid}:${i}`];
+       return `<button class="wk-dot${ok?" on":""}${i===nx?" nx":""}" data-wki="${i}" aria-label="${wkWD(pid,i)}${ok?" ✓":""}">${ok?"✓":d+1}</button>`}).join("")}</div>`).join("")}</div>
+     <div class="row-btns"><button class="chip-btn" id="wkStopPlan">${t("wkStop")}</button></div></section>`;
+    html+=`<h3 class="wk-h">${t("wkOther")}</h3>`}
+  html+=WORDER.filter(x=>x!==pid).map(x=>{const P=WPLANS[x],dn=wkDoneN(x);
+    return `<section class="card wk-plan"><div class="row"><span class="wk-pem" aria-hidden="true">${P.em}</span><div class="nm"><h3>${esc(wkName(x))}</h3>
+      <small class="muted num">${t("wkLvl"+P.lvl)} · ${t("wkMeta").replace("{w}",P.wk).replace("{d}",P.dpw).replace("{m}",wkRange(x))}</small></div></div>
+     <p class="small" style="margin:8px 0 4px">${t("wd_"+x)}</p><div class="small muted">${t("wkNeed").replace("{x}",t("wn_"+x))}</div>
+     <div class="row-btns"><button class="chip-btn primary" data-wkpick="${x}">▶ ${dn?t("wkContinue").replace("{n}",dn).replace("{t}",wkTotal(x)):t("wkStartPlan")}</button></div></section>`}).join("");
+  const H=W.hist.slice(0,5);
+  if(H.length)html+=`<section class="card"><h3>${t("wkHist")}</h3>${H.map(h=>WPLANS[h.p]?`<div class="entry"><div class="nm"><div>${WPLANS[h.p].em} ${esc(wkName(h.p))}</div><small class="num">${dayLabel(dk(h.at))} · ${wkWD(h.p,h.i)}${h.full?"":" · "+t("wkPart")}</small></div><span class="kc num">${h.min} ${t("minShort")} · ${h.kcal} ${t("kcal")}</span></div>`:"").join("")}</section>`;
+  html+=(S.profile.dm?`<div class="alert">⚠ ${t("wkDm")}</div>`:"")+`<div class="note">${t("wkSafe")}</div>`;
+  $("#view").innerHTML=html;
+  $("#wkStart")?.addEventListener("click",()=>openWorkout(pid,wkNext(pid)));
+  $("#wkRestart")?.addEventListener("click",()=>{Object.keys(W.done).forEach(k=>{if(k.split(":")[0]===pid)delete W.done[k]});save();viewPlans()});
+  $("#wkStopPlan")?.addEventListener("click",()=>{W.plan=null;save();viewPlans()});
+  document.querySelectorAll("[data-wki]").forEach(b=>b.onclick=()=>openWorkout(pid,+b.dataset.wki));
+  document.querySelectorAll("[data-wkpick]").forEach(b=>b.onclick=()=>{const x=b.dataset.wkpick;W.plan=x;save();viewPlans();window.scrollTo(0,0);openWorkout(x,Math.max(0,wkNext(x)))})}
+
+// the first screen: what the workout holds, then Start
+function openWorkout(pid,i){if(!WPLANS[pid])return;if(i<0)i=0;const P=WPLANS[pid],ses=wkSession(pid,i),kc=wkKcal(ses.steps,ses.steps.map(stepSec));
+  const part=ph=>ses.steps.filter(s=>s.ph===ph&&s.m!=="rest"&&!s.r);
+  const li=s=>`<div class="pl-item"><div class="nm">${MV[s.m][3]} ${esc(t("mv_"+s.m))}<small class="num">${esc(amtLabel(s))}</small></div></div>`;
+  sheet(`<div class="row"><h2 style="flex:1">${P.em} ${esc(wkName(pid))}</h2><button class="chip-btn" id="sx">${t("cancel")}</button></div>
+   <div class="small muted num">${wkWD(pid,i)} · ${t("wkMin").replace("{m}",wkMins(pid,i))} · ~${kc} ${t("kcal")}</div>
+   ${S.profile.dm?`<div class="alert">⚠ ${t("wkDm")}</div>`:""}<div class="note">${t("wkSafe")}</div>
+   <button class="btn" id="wkGo">▶ ${t("wkGo")}</button>
+   ${P.walk?`<div>${ses.steps.map(li).join("")}</div><div class="small muted">${t("wkWalkTip")}</div>`
+     :`<div><h3>${t("wkWarm")}</h3>${part("w").map(li).join("")}</div><div><h3>${t("wkMain")}${ses.R>1?` · ${t("wkRounds").replace("{n}",ses.R)}`:""}</h3>${part("m").map(li).join("")}</div><div><h3>${t("wkCool")}</h3>${part("c").map(li).join("")}</div>`}`);
+  $("#sx").onclick=closeSheet;$("#wkGo").onclick=()=>wkBegin(pid,i)}
+
+// the player: one move at a time, a countdown or a count, beeps, voice, and the screen kept on
+let WK=null,AC=null;
+function beep(f=880,d=.12){try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();if(AC.state==="suspended")AC.resume();
+  const o=AC.createOscillator(),g=AC.createGain(),n=AC.currentTime;o.frequency.value=f;g.gain.setValueAtTime(.25,n);g.gain.exponentialRampToValueAtTime(.001,n+d);o.connect(g);g.connect(AC.destination);o.start(n);o.stop(n+d+.02)}catch(e){}}
+const vib=()=>{try{navigator.vibrate?.(150)}catch(e){}};
+function say(x){if(!S.wk.voice||!x||!window.speechSynthesis)return;const L=locale(),c=L.slice(0,2);let v=null;
+  try{v=speechSynthesis.getVoices().find(z=>z.lang.replace("_","-").toLowerCase().startsWith(c))}catch(e){}
+  if(!v&&c!=="en")return;// no Tamil or Hindi voice on this phone: beeps only
+  try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(x);u.lang=L;if(v)u.voice=v;speechSynthesis.speak(u)}catch(e){}}
+function wkLock(){try{navigator.wakeLock?.request("screen").then(l=>{if(WK)WK.lock=l;else l.release()}).catch(()=>{})}catch(e){}}
+function wkStop(){if(!WK)return;clearInterval(WK.timer);try{WK.lock?.release()}catch(e){}try{window.speechSynthesis?.cancel()}catch(e){}WK=null}
+const wkEl=()=>((WK.pausedAt||Date.now())-WK.t0)/1000;
+const wkCap=s=>stepSec(s)*3+60;
+function wkBegin(pid,i){wkStop();const ses=wkSession(pid,i),steps=[{m:"rest",n:5,ph:"w",ready:1},...ses.steps];
+  WK={pid,i,steps,R:ses.R,k:0,t0:Date.now(),pausedAt:0,secs:steps.map(()=>0),half:false,beeped:-1,timer:0};
+  try{window.speechSynthesis?.getVoices()}catch(e){}beep(660,.05);wkLock();
+  sheet(`<div id="wkp"></div>`);$(".scrim").onclick=null;wkSay();wkShow();WK.timer=setInterval(wkTick,250)}
+function wkSay(){const s=WK.steps[WK.k],nx=WK.steps.slice(WK.k+1).find(x=>x.m!=="rest");
+  if(s.m!=="rest")say(t("mv_"+s.m)+". "+amtLabel(s));else if(nx)say((s.ready?t("wkGetReady"):t("mv_rest"))+". "+t("wkNextUp").replace("{x}",t("mv_"+nx.m)))}
+function wkShow(){const box=$("#wkp");if(!box||!WK)return;const s=WK.steps[WK.k],M=MV[s.m],P=WPLANS[WK.pid],rest=s.m==="rest",timed=M[1]==="t",n=WK.steps.length;
+  const nx=WK.steps.slice(WK.k+1).find(x=>x.m!=="rest"),show=rest&&nx?nx:s,tot=timed?s.n*(M[2]?2:1):0;
+  const stage=s.ready?esc(wkName(WK.pid)):rest?t("mv_rest"):s.ph==="w"?t("wkWarm"):s.ph==="c"?t("wkCool"):WK.R>1?t("wkRound").replace("{r}",s.r+1).replace("{n}",WK.R):t("wkMain");
+  box.innerHTML=`<div class="wk-top"><div class="row"><span class="small muted num" style="flex:1">${wkWD(WK.pid,WK.i)} · ${WK.k} / ${n-1}</span>
+    <button class="chip-btn" id="wkVoice" aria-pressed="${!!S.wk.voice}">${S.wk.voice?"🔊":"🔇"} ${t("wkVoice")}</button><button class="chip-btn" id="wkEnd">${t("wkEnd")}</button></div>
+   <div class="bar"><i style="width:${WK.k/(n-1)*100}%;background:var(--good)"></i></div></div>
+   <div class="wk-stage"><div class="small muted">${stage}</div><div class="wk-em" aria-hidden="true">${s.ready?"⏱️":rest?"⏸️":M[3]}</div>
+    <h2>${esc(rest?(s.ready?t("wkGetReady"):t("mv_rest")):t("mv_"+s.m))}</h2>
+    <div class="wk-big num" id="wkBig" aria-live="off">${timed?mmss(Math.ceil(Math.max(0,tot-wkEl()))):"× "+s.n}</div>
+    <div class="small muted" id="wkSub">${M[2]&&!rest?(timed&&wkEl()>=tot/2?t("wkSwitch"):t("wkEach")):""}${WK.pausedAt?` · ${t("wkPaused")}`:""}</div>
+    ${rest&&nx?`<div class="wk-next"><b>${esc(t("wkNextUp").replace("{x}",t("mv_"+nx.m)))}</b> · <span class="num">${esc(amtLabel(nx))}</span><br>${esc(t("mh_"+nx.m))}</div>`:`<p class="wk-how">${esc(t("mh_"+s.m))}</p>`}
+    ${P.walk?"":`<a class="small wk-yt" target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=${encodeURIComponent(wkYt(show.m))}">▶ ${t("wkHowYt")}</a>`}</div>
+   <div class="wk-bot">${timed?"":`<button class="btn" id="wkDone">✓ ${t("wkDone")}</button>`}
+   <div class="wk-ctl"><button class="btn ghost" id="wkPrev" ${WK.k?"":"disabled"} aria-label="${t("wkBack")}">⏮</button><button class="btn ghost" id="wkPause">${WK.pausedAt?"▶ "+t("wkResume"):"⏸ "+t("wkPause")}</button><button class="btn ghost" id="wkNext" aria-label="${t("wkSkip")}">⏭</button></div></div>`;
+  $("#wkVoice").onclick=()=>{S.wk.voice=!S.wk.voice;save();if(!S.wk.voice)try{speechSynthesis.cancel()}catch(e){}wkShow()};
+  $("#wkEnd").onclick=()=>wkFinish(false);$("#wkDone")?.addEventListener("click",()=>wkGo(1));$("#wkNext").onclick=()=>wkGo(1);$("#wkPrev").onclick=()=>wkGo(-1);
+  $("#wkPause").onclick=()=>{if(WK.pausedAt){WK.t0+=Date.now()-WK.pausedAt;WK.pausedAt=0}else WK.pausedAt=Date.now();wkShow()}}
+function wkTick(){if(!WK)return;if(!$("#wkp")){wkStop();return}if(WK.pausedAt||WK.over)return;
+  const s=WK.steps[WK.k],M=MV[s.m];if(M[1]!=="t")return;
+  const tot=s.n*(M[2]?2:1),el=wkEl(),left=Math.max(0,tot-el),L=Math.ceil(left),b=$("#wkBig");if(b)b.textContent=mmss(L);
+  if(M[2]&&!WK.half&&s.m!=="rest"&&el>=tot/2){WK.half=true;beep(990,.15);vib();say(t("wkSwitch"));const u=$("#wkSub");if(u)u.textContent=t("wkSwitch")}
+  if(L<=3&&L>0&&WK.beeped!==L){WK.beeped=L;beep(660,.08)}
+  if(el>=tot)wkGo(1,el-tot)}
+// leave the step: count the time spent on it, then move on (carry = seconds already into the next timed step, after the screen was off)
+function wkGo(dir,carry=0){const s=WK.steps[WK.k];if(!s.ready)WK.secs[WK.k]=Math.min(WK.secs[WK.k]+wkEl(),wkCap(s));
+  const k=WK.k+dir;if(k>=WK.steps.length){wkFinish(true);return}WK.k=Math.max(0,k);
+  const nx=WK.steps[WK.k];WK.t0=Date.now()-(MV[nx.m][1]==="t"?carry*1000:0);if(WK.pausedAt)WK.pausedAt=Date.now();WK.half=false;WK.beeped=-1;
+  if(dir>0){beep(nx.m==="rest"?520:880,.15);vib()}wkSay();wkShow()}
+function wkFinish(all){if(!WK)return;const s=WK.steps[WK.k];WK.endAdd=0;if(!all&&s&&!s.ready){const b=WK.secs[WK.k];WK.secs[WK.k]=Math.min(b+wkEl(),wkCap(s));WK.endAdd=WK.secs[WK.k]-b}
+  WK.over=true;WK.pausedAt=WK.pausedAt||Date.now();
+  const main=WK.steps.map((x,j)=>[x,j]).filter(([x])=>x.ph==="m"&&x.m!=="rest"),done=all?main.length:main.filter(([x,j])=>j<WK.k).length;
+  const full=all||done>=main.length*.7,secs=WK.secs.reduce((a,b)=>a+b,0),min=Math.round(secs/60),kc=wkKcal(WK.steps,WK.secs);
+  const box=$("#wkp");if(!box)return;
+  if(all){wkSave(full,min,kc);return}
+  box.innerHTML=`<div></div><div class="wk-stage"><div class="wk-em" aria-hidden="true">⏹️</div><h2>${t("wkEndQ")}</h2>
+    <div class="num">${t("wkSoFar").replace("{m}",min).replace("{k}",kc)}</div>${min<1?`<div class="small muted">${t("wkNoSave")}</div>`:full?"":`<div class="small muted">${t("wkPartial")}</div>`}</div>
+   <div class="wk-bot">${min>=1?`<button class="btn" id="wkSave">✓ ${t("save")}</button>`:""}<div class="grid2"><button class="btn ghost" id="wkKeep">▶ ${t("wkKeep")}</button><button class="btn ghost" id="wkDrop">${t("wkDiscard")}</button></div></div>`;
+  $("#wkSave")?.addEventListener("click",()=>wkSave(full,min,kc));
+  $("#wkKeep").onclick=()=>{WK.over=false;WK.secs[WK.k]-=WK.endAdd||0;WK.t0+=Date.now()-WK.pausedAt;WK.pausedAt=0;wkShow()};
+  $("#wkDrop").onclick=()=>{closeSheet();render()}}
+function wkSave(full,min,kc){const k=todayKey(),P=WPLANS[WK.pid],{pid,i}=WK,at=Date.now();
+  (S.ex[k]=S.ex[k]||[]).push({id:uid(),type:P.type,min:Math.max(1,min),kcal:kc,wk:{p:pid,i,at}});
+  if(full)S.wk.done[`${pid}:${i}`]=at;S.wk.hist.unshift({p:pid,i,at,min:Math.max(1,min),kcal:kc,full});S.wk.hist=S.wk.hist.slice(0,60);save();
+  clearInterval(WK.timer);try{WK.lock?.release()}catch(e){}beep(880,.12);setTimeout(()=>beep(1175,.2),160);say(t("wkWell"));
+  const nx=S.wk.plan===pid?wkNext(pid):-2;
+  $("#wkp").innerHTML=`<div></div><div class="wk-stage"><div class="wk-em" aria-hidden="true">🎉</div><h2>${t("wkWell")}</h2>
+    <div class="num" style="font-weight:600">${t("wkSaved").replace("{m}",Math.max(1,min)).replace("{k}",kc)}</div>
+    ${full?"":`<div class="small muted">${t("wkPartial")}</div>`}
+    ${nx===-1?`<div style="font-weight:600;color:var(--good)">🏆 ${t("wkFinished")}</div>`:nx>=0?`<div class="small muted">${t("wkNextUp").replace("{x}",wkWD(pid,nx))}</div>`:""}</div>
+   <div class="wk-bot"><button class="btn" id="wkClose">${t("close")}</button></div>`;
+  $("#wkClose").onclick=()=>{closeSheet();render()}}
+// removing a saved workout from Exercise also takes it off the plan and the history
+function wkUnsave(w){if(!w||!w.at)return;S.wk.hist=S.wk.hist.filter(h=>h.at!==w.at);const key=`${w.p}:${w.i}`;if(S.wk.done[key]===w.at)delete S.wk.done[key]}
+document.addEventListener("visibilitychange",()=>{if(!WK||WK.over)return;
+  if(document.hidden){if(!WPLANS[WK.pid].walk&&!WK.pausedAt)WK.pausedAt=Date.now()}else{wkLock();wkShow()}});
+// Today: the next workout of the plan, or a way to the plans
+function wkTodayChip(){const pid=S.wk.plan;if(pid&&WPLANS[pid]){const nx=wkNext(pid);
+    if(S.wk.hist.some(h=>h.full&&h.p===pid&&dk(h.at)===todayKey()))return `<button class="chip-btn wk-today" data-wkplans="1">✓ ${t("wkDoneToday")}</button>`;
+    if(nx>=0)return `<button class="chip-btn primary wk-today" data-wkgo="${pid}:${nx}">▶ ${esc(t("wkTodayBtn").replace("{x}",wkWD(pid,nx)))}</button>`}
+  return `<button class="chip-btn wk-today" data-wkplans="1">🏋️ ${t("wkTry")}</button>`}
+function bindWkToday(){document.querySelectorAll("[data-wkgo]").forEach(b=>b.onclick=()=>{const [p,i]=b.dataset.wkgo.split(":");openWorkout(p,+i)});
+  document.querySelectorAll("[data-wkplans]").forEach(b=>b.onclick=()=>{tab="recipes";planSeg="workout";window.scrollTo(0,0);render()})}
+
+/* ---------- grocery list: the raw ingredients for the meals in the diet plan ---------- */
+let GRP=null,grocR=null;
+function grocDish(id){if(!GRP){GRP={};for(const [k,v] of Object.entries(GDISH)){const [a,b]=v.split("|");
+    GRP[k]={g:a?a.split(",").map(x=>{const [i,n]=x.split(":");return[i,+n]}):[],sp:b?b.split(","):[]}}}return GRP[id]}
+const GGROUPS=["veg","fruit","grain","dal","dairy","meat","oil","pantry","spice"];
+function grocCalc(r,ppl){const tk=todayKey(),W=weekPlan(r==="next"?1:0),days=r==="next"?W:W.filter(x=>x.d>=tk),need={},sp=new Set(),other={};
+  days.forEach(D=>Object.values(D.meals).forEach(M=>M.items.forEach(it=>{const R=grocDish(it.f.id);
+    if(!R){other[it.f.id]=(other[it.f.id]||0)+it.g*ppl;return}
+    R.g.forEach(([i,n])=>need[i]=(need[i]||0)+n*it.g/100*ppl);R.sp.forEach(x=>sp.add(x))})));
+  const items=Object.entries(need).filter(([id,g])=>GITEMS[id]&&g>=.5).map(([id,g])=>({id,g,grp:GITEMS[id][3]}));
+  return{days,items,sp:[...sp].filter(id=>GITEMS[id]),other}}
+// shop-friendly amounts: counts for eggs, fruit, lemons, coconut and bread; litres for milk and oil; else rounded up weights
+function gAmt(id,g){const pc=GITEMS[id]?.[4]||0,U={ta:["கி","கிலோ","மி.லி","லி"],hi:["ग्रा","किलो","मि.ली","ली"]}[S.lang]||["g","kg","ml","L"],nf=x=>(+x.toFixed(2)).toLocaleString(locale());
+  if(pc>0){const n=Math.max(1,Math.ceil(g/pc-.15));return id==="bread"?t("grSlices").replace("{n}",n):String(n)}
+  if(pc<0){const ml=g/(id==="milk"?1.03:.92),r=Math.max(50,Math.ceil(ml/50)*50);return r>=1000?`${nf(Math.ceil(ml/250)*.25)} ${U[3]}`:`${r} ${U[2]}`}
+  if(g>=2000)return `${nf(Math.ceil(g/250)*.25)} ${U[1]}`;
+  const r=g>=500?Math.ceil(g/100)*100:g>=100?Math.ceil(g/50)*50:Math.max(25,Math.ceil(g/25)*25);
+  return r>=1000?`${nf(Math.ceil(g/100)/10)} ${U[1]}`:`${r} ${U[0]}`}
+const gName=id=>GITEMS[id][S.lang==="ta"?1:S.lang==="hi"?2:0];
+const gDate=d=>new Date(d+"T12:00").toLocaleDateString(locale(),{weekday:"short",day:"numeric",month:"short"});
+function openGrocery(){const G=S.groc;if(!grocR){const wd=new Date().getDay();grocR=wd===6||wd===0?"next":"rest"}
+  const {days,items,sp,other}=grocCalc(grocR,G.ppl),wk0=planDays()[0],rk=grocR==="next"?planDays(1)[0]:wk0;
+  for(const k of Object.keys(G.chk))if(k.split("|")[0]<wk0)delete G.chk[k];
+  const ck=id=>!!G.chk[`${rk}|${id}`];
+  const row=(id,label,amt)=>`<label class="gi${ck(id)?" done":""}"><input type="checkbox" data-gk="${esc(id)}" ${ck(id)?"checked":""}><span class="nm">${esc(label)}</span>${amt?`<span class="amt num">${esc(amt)}</span>`:""}</label>`;
+  const groups=GGROUPS.map(gr=>{const rows=gr==="spice"?sp.slice().sort((a,b)=>gName(a).localeCompare(gName(b))).map(id=>row(id,gName(id),""))
+      :items.filter(x=>x.grp===gr).sort((a,b)=>b.g-a.g).map(x=>row(x.id,gName(x.id),gAmt(x.id,x.g)));
+    return rows.length?`<div class="gg"><h3>${t("gg_"+gr)}</h3>${rows.join("")}</div>`:""}).join("");
+  const oth=Object.entries(other).filter(([id])=>FOOD[id]).map(([id,g])=>row("dish_"+id,fname(FOOD[id]),`${Math.round(g)} g`)).join("");
+  const mine=G.mine.map(m=>`<div class="gi${m.done?" done":""}"><input type="checkbox" data-gm="${m.id}" ${m.done?"checked":""} aria-label="${esc(m.n)}"><span class="nm">${esc(m.n)}</span><button class="x" data-gmdel="${m.id}" aria-label="${t("del")}">✕</button></div>`).join("");
+  const left=()=>items.filter(x=>!ck(x.id)).length+G.mine.filter(m=>!m.done).length;
+  const leftTxt=()=>{const n=left();return n?t("grLeft").replace("{n}",n):"✓ "+t("grAllDone")};
+  sheet(`<div class="row"><h2 style="flex:1">🛒 ${t("grocT")}</h2><button class="chip-btn" id="sx">${t("close")}</button></div>
+   <div class="seg" id="grR"><button data-r="rest" aria-pressed="${grocR==="rest"}">${t("grFrom")}</button><button data-r="next" aria-pressed="${grocR==="next"}">${t("grNext")}</button></div>
+   <div class="field">${t("grPeople")}<div class="seg" id="grP">${[1,2,3,4,5,6].map(n=>`<button data-n="${n}" aria-pressed="${G.ppl===n}">${n}</button>`).join("")}</div></div>
+   <div class="small muted">${days.length>1?t("grFor").replace("{a}",gDate(days[0].d)).replace("{b}",gDate(days[days.length-1].d)).replace("{n}",days.length):days.length?t("grFor1").replace("{a}",gDate(days[0].d)):""}</div>
+   <div class="row-btns"><button class="chip-btn primary" id="grShare">📤 ${t("grShare")}</button><button class="chip-btn" id="grClear">${t("grClear")}</button></div>
+   <div class="small num" id="grLeft" style="font-weight:600">${leftTxt()}</div>
+   ${groups}${oth?`<div class="gg"><h3>${t("gg_other")}</h3>${oth}</div>`:""}
+   <div class="gg"><h3>${t("gg_mine")}</h3>${mine}<form class="ask" id="grAddF" style="margin-top:8px"><input id="grAddI" maxlength="60" placeholder="${t("grAddPh")}" aria-label="${t("grAdd")}"><button>${t("add")}</button></form></div>
+   <div class="note">${t("grNote")}</div>`);
+  $("#sx").onclick=closeSheet;
+  $("#grR").onclick=e=>{const b=e.target.closest("button");if(!b)return;grocR=b.dataset.r;openGrocery()};
+  $("#grP").onclick=e=>{const b=e.target.closest("button");if(!b)return;G.ppl=+b.dataset.n;save();openGrocery()};
+  document.querySelectorAll("[data-gk]").forEach(c=>c.onchange=()=>{const k=`${rk}|${c.dataset.gk}`;if(c.checked)G.chk[k]=1;else delete G.chk[k];save();
+    c.closest(".gi").classList.toggle("done",c.checked);$("#grLeft").textContent=leftTxt()});
+  document.querySelectorAll("[data-gm]").forEach(c=>c.onchange=()=>{const m=G.mine.find(x=>x.id===c.dataset.gm);if(m)m.done=c.checked;save();
+    c.closest(".gi").classList.toggle("done",c.checked);$("#grLeft").textContent=leftTxt()});
+  document.querySelectorAll("[data-gmdel]").forEach(b=>b.onclick=()=>{G.mine=G.mine.filter(x=>x.id!==b.dataset.gmdel);save();openGrocery()});
+  $("#grAddF").onsubmit=e=>{e.preventDefault();const v=$("#grAddI").value.trim();if(!v)return;G.mine.push({id:uid(),n:v.slice(0,60),done:false});save();openGrocery();setTimeout(()=>$("#grAddI")?.focus(),50)};
+  $("#grClear").onclick=()=>{Object.keys(G.chk).forEach(k=>{if(k.startsWith(rk+"|"))delete G.chk[k]});G.mine=G.mine.filter(m=>!m.done);save();openGrocery()};
+  $("#grShare").onclick=()=>{const lines=[`🛒 ${t("grocT")} · ${days.length?gDate(days[0].d)+" – "+gDate(days[days.length-1].d):""}${G.ppl>1?" · "+t("grPpl").replace("{n}",G.ppl):""}`];
+    GGROUPS.forEach(gr=>{if(gr==="spice"){const L=sp.filter(id=>!ck(id)).map(gName);if(L.length)lines.push("",`${t("gg_spice")}: ${L.join(", ")}`);return}
+      const R=items.filter(x=>x.grp===gr&&!ck(x.id)).sort((a,b)=>b.g-a.g);if(R.length){lines.push("",t("gg_"+gr));R.forEach(x=>lines.push(`☐ ${gName(x.id)} – ${gAmt(x.id,x.g)}`))}});
+    const O=Object.entries(other).filter(([id])=>FOOD[id]&&!ck("dish_"+id));if(O.length){lines.push("",t("gg_other"));O.forEach(([id,g])=>lines.push(`☐ ${fname(FOOD[id])} – ${Math.round(g)} g`))}
+    const M=G.mine.filter(m=>!m.done);if(M.length){lines.push("",t("gg_mine"));M.forEach(m=>lines.push(`☐ ${m.n}`))}
+    lines.push("",`${t("madeWith")} ${location.origin+location.pathname}`);shareText(lines.join("\n"))}}
 
 /* ---------- wiring ---------- */
 document.querySelectorAll("[data-tab]").forEach(b=>b.onclick=()=>{tab=b.dataset.tab;window.scrollTo(0,0);render()});
@@ -2024,7 +2504,7 @@ $("#profileBtn").onclick=openProfile;
 $("#remBtn").onclick=openReminders;
 document.querySelectorAll("[data-lang]").forEach(b=>b.onclick=()=>{S.lang=b.dataset.lang;save();render()});
 document.addEventListener("keydown",e=>{if(e.key==="Escape")closeSheet()});
-function route(h){h=String(h||"").replace(/^#/,"");const P={plans:"diet",diet:"diet",fast:"fast",fasting:"fast",recipes:"recipes"};
+function route(h){h=String(h||"").replace(/^#/,"");const P={plans:"diet",diet:"diet",fast:"fast",fasting:"fast",recipes:"recipes",workouts:"workout",workout:"workout"};
   if(h in P){tab="recipes";planSeg=P[h];return true}if(h in {today:1,report:1,coach:1}){tab=h;return true}return false}
 route(location.hash);
 render();
